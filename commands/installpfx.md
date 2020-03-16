@@ -28,8 +28,8 @@ does not prompt a confirm dialog.
 ## Syntax
 
 ```powershell
-installpfx [-cert_path] <String> [-password_] 
-<Object> [<CommonParameters>]  
+installpfx [-cert_path] <String> 
+[-password_] <Object> [<CommonParameters>]  
 ```
 
 ## Parameters

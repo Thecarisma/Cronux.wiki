@@ -21,8 +21,8 @@ Date       : Jan-06-2019
 ## Syntax
 
 ```powershell
-pstobat [[-batch_path] <String>] [[-embed] 
-<String>] [<CommonParameters>]  
+pstobat [[-batch_path] <String>] 
+[[-embed] <String>] [<CommonParameters>]  
 ```
 
 ## Parameters

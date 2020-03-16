@@ -43,8 +43,8 @@ The command is executed in the monitored folder.
 ## Syntax
 
 ```powershell
-watcher [-FolderPath] <String> 
-[-CommandToExecute] <String> [-Create] [-Delete] [-Change] [-Rename] [<CommonParameters>]  
+watcher [-FolderPath] 
+<String> [-CommandToExecute] <String> [-Create] [-Delete] [-Change] [-Rename] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -68,11 +68,11 @@ the command to execute when an event occur
 the command accepted is powershell for batch 
 command call 'watcherb'
 you following variables index are set for the command 
-0 - file name only
-1 - the event name
-2 - formated date
-3 - the file path relative to the monitored folder
-4 - the full file path
+ - 0 - file name only
+ - 1 - the event name
+ - 2 - formated date
+ - 3 - the file path relative to the monitored folder
+ - 4 - the full file path
 
 e.g to print out the name of the file that change
 Write-Output {0}

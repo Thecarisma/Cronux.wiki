@@ -38,9 +38,10 @@ Brought to you by MOBZystems, Home of Tools
 ## Syntax
 
 ```powershell
-superwatcher [-Path] <String> 
-[[-Filter] <String>] [-Recurse] [-SkipHiddenFolder] [-CreatedAction <ScriptBlock>] [-DeletedAction <ScriptBlock>] 
-[-ChangedAction <ScriptBlock>] [-RenamedAction <ScriptBlock>] [-KeyboardTimeout <Int32>] [<CommonParameters>]  
+superwatcher [-Path] 
+<String> [[-Filter] <String>] [-Recurse] [-SkipHiddenFolder] [-CreatedAction <ScriptBlock>] [-DeletedAction 
+<ScriptBlock>] [-ChangedAction <ScriptBlock>] [-RenamedAction <ScriptBlock>] [-KeyboardTimeout <Int32>] 
+[<CommonParameters>]  
 ```
 
 ## Parameters

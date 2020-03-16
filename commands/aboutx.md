@@ -25,8 +25,8 @@ Most importantly this script holds the actual version of Cronux.
 ## Syntax
 
 ```powershell
-aboutx [-Version] [-Year] [-Author] [-Licence] 
-[<CommonParameters>]  
+aboutx [-Version] [-Year] [-Author] 
+[-Licence] [<CommonParameters>]  
 ```
 
 ## Parameters

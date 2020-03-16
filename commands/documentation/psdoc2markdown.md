@@ -28,8 +28,9 @@ shell
 ## Syntax
 
 ```powershell
-psdoc2markdown [-PsDocPath] 
-<String> [-OutputFolder] <String> [-SkipHtml] [-SkipNotes] [-Silent] [-Recurse] [<CommonParameters>]  
+psdoc2markdown 
+[-PsDocPath] <String> [-OutputFolder] <String> [-SkipHtml] [-SkipNotes] [-SkipIndex] [-Silent] [-Recurse] 
+[<CommonParameters>]  
 ```
 
 ## Parameters
@@ -76,6 +77,19 @@ Accept wildcard characters?  false
 ### -SkipNotes [:SwitchParameter]
 
 do not add notes detail before description
+
+```powershell
+Required?                    false
+Position?                    named
+Default value                False
+Accept pipeline input?       false
+Accept wildcard characters?  false
+
+```
+
+### -SkipIndex [:SwitchParameter]
+
+do not generate index.md for each folder
 
 ```powershell
 Required?                    false

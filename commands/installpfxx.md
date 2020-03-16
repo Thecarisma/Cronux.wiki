@@ -35,8 +35,8 @@ Cert:\LocalMachine\Root when working from CLI only.
 ## Syntax
 
 ```powershell
-installpfxx [-cert_path] <String> [-password_] 
-<String> [[-store_location] <String>] [<CommonParameters>]  
+installpfxx [-cert_path] <String> 
+[-password_] <String> [[-store_location] <String>] [<CommonParameters>]  
 ```
 
 ## Parameters

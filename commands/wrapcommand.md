@@ -21,8 +21,8 @@ Date       : Jan-06-2019
 ## Syntax
 
 ```powershell
-wrapcommand [-File] [-command_list_file_path] 
-<String> [-output_folder_path] <String> [<CommonParameters>]  
+wrapcommand [-File] 
+[-command_list_file_path] <String> [-output_folder_path] <String> [<CommonParameters>]  
 ```
 
 ## Parameters

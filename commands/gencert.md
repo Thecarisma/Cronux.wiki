@@ -28,8 +28,8 @@ is generated.
 ## Syntax
 
 ```powershell
-gencert [-cert_name] <String> [-expiry_year_] 
-<Int32> [-type] <String> [-output_folder_path] <String> [-DontExport] [<CommonParameters>]  
+gencert [-cert_name] <String> 
+[-expiry_year_] <Int32> [-type] <String> [-output_folder_path] <String> [-DontExport] [<CommonParameters>]  
 ```
 
 ## Parameters

@@ -23,8 +23,8 @@ shell
 ## Syntax
 
 ```powershell
-ps12markdown [-Path] <String> 
-[-OutputFolder] <String> [-SkipHtml] [-SkipNotes] [-Silent] [-Recurse] [-Keep] [<CommonParameters>]  
+ps12markdown [-Path] 
+<String> [-OutputFolder] <String> [-SkipHtml] [-SkipNotes] [-Silent] [-Recurse] [-Keep] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -145,7 +145,7 @@ System.String
 
     
 ```powershell
-ps12markdown .\commands\ .\dist\cronux_doc\ -Recurse
+ps12markdown .\ .\dist\Cronux.wiki\ -Recurse
 ```
     
     
