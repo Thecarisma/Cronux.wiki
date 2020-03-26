@@ -6,6 +6,7 @@
 ---
 
 - [watcher](./watcher.md)
+- [touch](./touch.md)
 - [superwatcher](./superwatcher.md)
 - [watcherb](./watcherb.md)
 

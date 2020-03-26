@@ -64,18 +64,6 @@ docronux
     
     
     
-##  EXAMPLE 2 
-
-    
-```powershell
-
-```
-    
-    
-    
-    
-    
-    
     
 ## Related links
 
