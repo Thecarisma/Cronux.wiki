@@ -36,8 +36,6 @@ makepsunsafe [<CommonParameters>]
 
 ## Parameters
 
-```
-
 ### CommonParameters
 
 This cmdlet supports the common parameters: Verbose, Debug,
