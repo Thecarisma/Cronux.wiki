@@ -5,8 +5,8 @@
 
 ---
 
-- [installpfx](./installpfx.md)
-- [gencodesigncert](./gencodesigncert.md)
-- [gencert](./gencert.md)
-- [installpfxx](./installpfxx.md)
+- [installpfx](./installpfx)
+- [gencodesigncert](./gencodesigncert)
+- [gencert](./gencert)
+- [installpfxx](./installpfxx)
 

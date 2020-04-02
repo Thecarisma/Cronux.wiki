@@ -5,5 +5,5 @@
 
 ---
 
-- [printhead](./printhead.md)
+- [printhead](./printhead)
 

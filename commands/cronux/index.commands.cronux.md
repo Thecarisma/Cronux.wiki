@@ -5,15 +5,15 @@
 
 ---
 
-- [aboutx](./aboutx.md)
-- [helpx](./helpx.md)
-- [listx](./listx.md)
-- [uninstallx](./uninstallx.md)
-- [versionx](./versionx.md)
-- [removecommand](./removecommand.md)
-- [installfolderx](./installfolderx.md)
-- [chelp](./chelp.md)
-- [installx](./installx.md)
-- [buildcronux](./buildcronux.md)
-- [updatex](./updatex.md)
+- [aboutx](./aboutx)
+- [helpx](./helpx)
+- [listx](./listx)
+- [uninstallx](./uninstallx)
+- [versionx](./versionx)
+- [removecommand](./removecommand)
+- [installfolderx](./installfolderx)
+- [chelp](./chelp)
+- [installx](./installx)
+- [buildcronux](./buildcronux)
+- [updatex](./updatex)
 

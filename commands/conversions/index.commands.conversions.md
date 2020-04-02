@@ -5,7 +5,7 @@
 
 ---
 
-- [pstobat](./pstobat.md)
-- [batforps](./batforps.md)
-- [wrapcommand](./wrapcommand.md)
+- [pstobat](./pstobat)
+- [batforps](./batforps)
+- [wrapcommand](./wrapcommand)
 
