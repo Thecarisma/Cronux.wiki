@@ -24,7 +24,7 @@ shell
 
 ```powershell
 ps12markdown [-Path] <String> 
-[-OutputFolder] <String> [-SkipHtml] [-SkipNotes] [-Silent] [-Recurse] [-Keep] [<CommonParameters>]  
+[-OutputFolder] <String> [[-ProjectName] <String>] [-SkipHtml] [-SkipNotes] [-Silent] [-Recurse] [-Keep] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -49,6 +49,19 @@ the folder to put generated exported documenation
 ```powershell
 Required?                    true
 Position?                    2
+Default value                
+Accept pipeline input?       false
+Accept wildcard characters?  false
+
+```
+
+### -ProjectName :String
+
+The project name
+
+```powershell
+Required?                    false
+Position?                    3
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false

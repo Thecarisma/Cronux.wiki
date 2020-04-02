@@ -29,7 +29,8 @@ shell
 
 ```powershell
 psdoc2markdown [-PsDocPath] 
-<String> [-OutputFolder] <String> [-SkipHtml] [-SkipNotes] [-SkipIndex] [-Silent] [-Recurse] [<CommonParameters>]  
+<String> [-OutputFolder] <String> [[-ProjectName] <String>] [-SkipHtml] [-SkipNotes] [-SkipIndex] [-Silent] [-Recurse] 
+[<CommonParameters>]  
 ```
 
 ## Parameters
@@ -54,6 +55,19 @@ the folder to put generated markdown
 ```powershell
 Required?                    true
 Position?                    2
+Default value                
+Accept pipeline input?       false
+Accept wildcard characters?  false
+
+```
+
+### -ProjectName :String
+
+The project name
+
+```powershell
+Required?                    false
+Position?                    3
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
