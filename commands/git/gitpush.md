@@ -8,7 +8,7 @@
 ```notes
 File Name  : gitpush.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
-Date       : Jan-03-2019
+Date       : Jan-03-2020
 ```
 
 ---
@@ -42,7 +42,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### CommonParameters

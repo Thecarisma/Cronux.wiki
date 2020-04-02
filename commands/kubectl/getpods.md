@@ -1,7 +1,7 @@
 
 # <p style="text-align: center;" align="center">getpods</p>
 
-<p style="text-align: center;" align="center">List the ip addresses of a url  </p>
+<p style="text-align: center;" align="center">Find all pods in the current context or pods by it name or matching part of a pod name  </p>
 
 ---
 
@@ -9,18 +9,22 @@
 Version    : 1.0
 File Name  : getpods.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
-Date       : March-25-2019
+Date       : March-25-2020
 ```
 
 ---
     
-Find pod by it name or matching part of a pod name using 
-kubectl. Kubectl is required for this command to work, it 
+Find all pods in the current context or pods 
+by it name or matching part of a pod name kubectl. 
+Kubectl is required for this command to work, it 
 can be downloaded from https://kubernetes.io/docs/tasks/tools/install-kubectl/
     
-If more than one pod is found that matches the specified 
-name, they will be printed. This command returns an iterabele 
-array of the Pod Object.
+If more than one pod is found that matches the 
+specified name, they will be printed. 
+    
+If the switch -Detail is added the output will be 
+an instance of the Pod Object below for each of the 
+pod.
     
 Pod Object
  - ----------
@@ -35,9 +39,13 @@ Priority
 PriorityClassName
 Node
 StartTime
-IP
-Image      
+IP  
+Port
+Image   
 }
+    
+This command requirs kubectl command line app to be 
+installed on the syetem to function.
     
 
   
@@ -45,8 +53,8 @@ Image
 ## Syntax
 
 ```powershell
-getpods [[-PodName] <String>] 
-[-BasicInfo] [-Single] [<CommonParameters>]  
+getpods [[-PodName] <String>] [-Detail] 
+[-Single] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -64,9 +72,9 @@ Accept wildcard characters?  false
 
 ```
 
-### -BasicInfo [:SwitchParameter]
+### -Detail [:SwitchParameter]
 
-this only fetch the basic info of a pod, name, ready, status. restarts, age
+this returns as array of the Pod class that can be iterated
 
 ```powershell
 Required?                    false
@@ -87,7 +95,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### CommonParameters
@@ -115,11 +122,11 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 
     
 ```powershell
-getpods mypod-service-5d94df45ff-pnnn
+getpods
 ```
     
-This will print out the pod detail of that specific pod 
-if found else nothin is printed out
+This will print out all the pod in the current 
+context the same way kubectl will prints it.
     
     
     
@@ -128,11 +135,68 @@ if found else nothin is printed out
 
     
 ```powershell
+getpods mypod-service-5d94df45ff-pnnn
+```
+    
+This will print out the pod brief of that 
+specific pod the same way kubectl will prints it 
+if found else nothing is printed out
+    
+    
+    
+    
+##  EXAMPLE 3 
+
+    
+```powershell
 getpods mypod
 ```
     
-If more than one pod has the name 'mypod' all the pod 
-with the name 'mypod' will be printed in the terminal
+If more than one pod has the name 'mypod' 
+all the pod with the name 'mypod' will be 
+printed in the terminal the same way kubectl 
+will prints it
+    
+    
+    
+    
+##  EXAMPLE 4 
+
+    
+```powershell
+getpods -Detail
+```
+    
+This will print out all the pod detail in the form 
+of the Pod object in the current context.
+    
+    
+    
+    
+##  EXAMPLE 5 
+
+    
+```powershell
+getpods -Detail mypod-service-5d94df45ff-pnnn
+```
+    
+This will print out the pod detail of that 
+specific pod if found else nothin is printed 
+out
+    
+    
+    
+    
+##  EXAMPLE 6 
+
+    
+```powershell
+getpods -Detail mypod
+```
+    
+If more than one pod has the name 'mypod' 
+all the pod with the name 'mypod' will be 
+printed in the terminal
     
     
     

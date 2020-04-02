@@ -5,5 +5,11 @@
 
 ---
 
+- [logpod](./logpod.md)
+- [podshell](./podshell.md)
+- [kubecontext](./kubecontext.md)
 - [getpods](./getpods.md)
+- [podexec](./podexec.md)
+- [portforward](./portforward.md)
+- [deletepod](./deletepod.md)
 

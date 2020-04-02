@@ -24,8 +24,8 @@ default if the branch name is not specified.
 ## Syntax
 
 ```powershell
-gitclone [-RepoUrl] <String> 
-[[-Branch] <String>] [<CommonParameters>]  
+gitclone [-RepoUrl] <String> [[-Branch] 
+<String>] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -51,7 +51,6 @@ Position?                    2
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### CommonParameters

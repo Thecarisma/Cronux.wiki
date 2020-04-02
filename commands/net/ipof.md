@@ -9,7 +9,7 @@
 Version    : 1.0
 File Name  : ipof.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
-Date       : March-25-2019
+Date       : March-25-2020
 ```
 
 ---
@@ -24,7 +24,7 @@ addresses.
 ## Syntax
 
 ```powershell
-ipof [[-URL] <String>] 
+ipof [[-URL] <String>] [-Head] 
 [<CommonParameters>]  
 ```
 
@@ -41,6 +41,18 @@ Default value
 Accept pipeline input?       false
 Accept wildcard characters?  false
 
+```
+
+### -Head [:SwitchParameter]
+
+Use the Invoke-WebRequest with Method HEAD to find Ip
+
+```powershell
+Required?                    false
+Position?                    named
+Default value                False
+Accept pipeline input?       false
+Accept wildcard characters?  false
 ```
 
 ### CommonParameters

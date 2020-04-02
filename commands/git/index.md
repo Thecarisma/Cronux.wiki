@@ -6,8 +6,9 @@
 ---
 
 - [gitclone](./gitclone.md)
-- [gitfpush](./gitfpush.md)
-- [gitpull](./gitpull.md)
 - [gitstatus](./gitstatus.md)
 - [gitpush](./gitpush.md)
+- [gitcommit](./gitcommit.md)
+- [gitpull](./gitpull.md)
+- [gitfpush](./gitfpush.md)
 

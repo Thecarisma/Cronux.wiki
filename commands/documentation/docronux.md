@@ -9,7 +9,7 @@
 Version    : 1.0
 File Name  : docronux.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
-Date       : March-16-2019
+Date       : March-16-2020
 ```
 
 ---
@@ -23,8 +23,7 @@ shell
 ## Syntax
 
 ```powershell
-docronux 
-[<CommonParameters>]  
+docronux [<CommonParameters>]  
 ```
 
 ## Parameters

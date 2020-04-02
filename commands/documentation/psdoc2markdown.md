@@ -9,7 +9,7 @@
 Version    : 1.0
 File Name  : markdownpsdoc.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
-Date       : Jan-08-2019
+Date       : Jan-08-2020
 ```
 
 ---
@@ -28,9 +28,8 @@ shell
 ## Syntax
 
 ```powershell
-psdoc2markdown 
-[-PsDocPath] <String> [-OutputFolder] <String> [-SkipHtml] [-SkipNotes] [-SkipIndex] [-Silent] [-Recurse] 
-[<CommonParameters>]  
+psdoc2markdown [-PsDocPath] 
+<String> [-OutputFolder] <String> [-SkipHtml] [-SkipNotes] [-SkipIndex] [-Silent] [-Recurse] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -123,7 +122,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### CommonParameters

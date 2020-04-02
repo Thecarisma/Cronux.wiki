@@ -5,5 +5,9 @@
 
 ---
 
+- [close](./close.md)
+- [elevate](./elevate.md)
+- [makepssafeagain](./makepssafeagain.md)
+- [makepsunsafe](./makepsunsafe.md)
 - [whatami](./whatami.md)
 

@@ -9,7 +9,7 @@
 Version    : 1.0
 File Name  : psdoc.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
-Date       : March-12-2019
+Date       : March-12-2020
 ```
 
 ---
@@ -78,7 +78,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### CommonParameters
