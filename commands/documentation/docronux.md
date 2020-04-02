@@ -1,7 +1,7 @@
 
 # <p style="text-align: center;" align="center">docronux</p>
 
-<p style="text-align: center;" align="center">generate documenation for Cronux  </p>
+<p style="text-align: center;" align="center">Generate documenation for Cronux  </p>
 
 ---
 

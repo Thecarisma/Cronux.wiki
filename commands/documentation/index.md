@@ -5,8 +5,9 @@
 
 ---
 
-- [ps12markdown](./ps12markdown)
+- [markdown2rst](./markdown2rst)
 - [docronux](./docronux)
 - [psdoc](./psdoc)
+- [ps12markdown](./ps12markdown)
 - [psdoc2markdown](./psdoc2markdown)
 
