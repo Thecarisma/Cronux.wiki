@@ -5,5 +5,5 @@
 
 ---
 
-- [inner](./inner/index.md)
+- [inner](./inner)
 

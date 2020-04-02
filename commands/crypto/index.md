@@ -5,6 +5,6 @@
 
 ---
 
-- [base64s](./base64s.md)
-- [base64](./base64.md)
+- [base64s](./base64s)
+- [base64](./base64)
 

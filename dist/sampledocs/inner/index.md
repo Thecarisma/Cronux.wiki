@@ -5,5 +5,6 @@
 
 ---
 
-- [podshell](./podshell.md)
+- [podshell](./podshell)
+- [superinner](./superinner)
 

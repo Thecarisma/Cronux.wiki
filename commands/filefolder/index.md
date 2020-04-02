@@ -5,9 +5,9 @@
 
 ---
 
-- [extractx](./extractx.md)
-- [touch](./touch.md)
-- [superwatcher](./superwatcher.md)
-- [watcherb](./watcherb.md)
-- [watcher](./watcher.md)
+- [extractx](./extractx)
+- [touch](./touch)
+- [superwatcher](./superwatcher)
+- [watcherb](./watcherb)
+- [watcher](./watcher)
 

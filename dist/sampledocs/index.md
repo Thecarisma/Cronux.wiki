@@ -5,7 +5,7 @@
 
 ---
 
-- [aboutx](./aboutx.md)
-- [buildcronux](./buildcronux.md)
-- [inner](./inner/index.md)
+- [aboutx](./aboutx)
+- [buildcronux](./buildcronux)
+- [inner](./inner)
 

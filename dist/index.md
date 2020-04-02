@@ -5,6 +5,6 @@
 
 ---
 
-- [test](./test/index.md)
-- [sampledocs](./sampledocs/index.md)
+- [test](./test)
+- [sampledocs](./sampledocs)
 

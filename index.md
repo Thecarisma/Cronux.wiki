@@ -5,6 +5,6 @@
 
 ---
 
-- [dist](./dist/index.md)
-- [commands](./commands/index.md)
+- [dist](./dist)
+- [commands](./commands)
 

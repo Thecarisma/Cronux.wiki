@@ -5,10 +5,10 @@
 
 ---
 
-- [gitclone](./gitclone.md)
-- [gitstatus](./gitstatus.md)
-- [gitpush](./gitpush.md)
-- [gitcommit](./gitcommit.md)
-- [gitpull](./gitpull.md)
-- [gitfpush](./gitfpush.md)
+- [gitclone](./gitclone)
+- [gitstatus](./gitstatus)
+- [gitpush](./gitpush)
+- [gitcommit](./gitcommit)
+- [gitpull](./gitpull)
+- [gitfpush](./gitfpush)
 

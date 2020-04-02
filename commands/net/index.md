@@ -5,5 +5,5 @@
 
 ---
 
-- [ipof](./ipof.md)
+- [ipof](./ipof)
 
