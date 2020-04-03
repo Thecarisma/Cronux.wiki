@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">extractx</p>
+# extractx
 
-<p style="text-align: center;" align="center">  </p>
+  
 
 ---
 
@@ -37,7 +37,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Application [:SwitchParameter]
@@ -57,7 +56,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

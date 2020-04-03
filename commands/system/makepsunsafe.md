@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">makepsunsafe</p>
+# makepsunsafe
 
-<p style="text-align: center;" align="center">Allow powershell to execute unsigned .ps1 files without any warning  </p>
+Allow powershell to execute unsigned .ps1 files without any warning  
 
 ---
 
@@ -42,7 +42,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

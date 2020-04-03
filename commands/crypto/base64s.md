@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">base64s</p>
+# base64s
 
-<p style="text-align: center;" align="center">Convert string to base64  </p>
+Convert string to base64  
 
 ---
 
@@ -39,7 +39,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -ToJson [:SwitchParameter]
@@ -51,7 +50,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -AndCopyToClipboard [:SwitchParameter]
@@ -63,7 +61,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -WriteToFile [:SwitchParameter]
@@ -83,7 +80,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

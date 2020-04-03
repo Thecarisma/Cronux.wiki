@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">chelp</p>
+# chelp
 
-<p style="text-align: center;" align="center">Alias for helpx  </p>
+Alias for helpx  
 
 ---
 
@@ -33,7 +33,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

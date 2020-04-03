@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">whatami</p>
+# whatami
 
-<p style="text-align: center;" align="center">Tell you what you are  </p>
+Tell you what you are  
 
 ---
 
@@ -34,7 +34,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

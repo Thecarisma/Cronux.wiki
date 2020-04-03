@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">podexec</p>
+# podexec
 
-<p style="text-align: center;" align="center">Execute a command in a pod using it full name or select from matching pods.  </p>
+Execute a command in a pod using it full name or select from matching pods.  
 
 ---
 
@@ -28,8 +28,8 @@ The commands after the pod name are executed.
 ## Syntax
 
 ```powershell
-podexec [-PodName] <String> -Commands 
-<String[]> [<CommonParameters>]  
+podexec [-PodName] <String> -Commands <String[]> 
+[<CommonParameters>]  
 ```
 
 ## Parameters
@@ -44,7 +44,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Commands :String[]
@@ -64,7 +63,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

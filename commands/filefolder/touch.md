@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">touch</p>
+# touch
 
-<p style="text-align: center;" align="center">Create a new file in the current directory  </p>
+Create a new file in the current directory  
 
 ---
 
@@ -23,8 +23,7 @@ directory.
 ## Syntax
 
 ```powershell
-touch [[-FileName] <String>] 
-[<CommonParameters>]  
+touch [[-FileName] <String>] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -47,7 +46,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

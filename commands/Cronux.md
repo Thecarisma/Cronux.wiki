@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">Cronux</p>
+# Cronux
 
-<p style="text-align: center;" align="center">  </p>
+  
 
 ---
 
@@ -32,7 +32,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

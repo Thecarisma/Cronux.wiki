@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">.\commands\conversions </p>
+# commands/conversions 
 
-<p style="text-align: center;" align="center">Content of .\commands\conversions </p>
+Content of commands/conversions 
 
 ---
 

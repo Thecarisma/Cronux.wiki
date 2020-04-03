@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">.\commands\cronux </p>
+# commands/cronux 
 
-<p style="text-align: center;" align="center">Content of .\commands\cronux </p>
+Content of commands/cronux 
 
 ---
 

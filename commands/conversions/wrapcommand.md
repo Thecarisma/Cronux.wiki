@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">wrapcommand</p>
+# wrapcommand
 
-<p style="text-align: center;" align="center">  </p>
+  
 
 ---
 
@@ -21,8 +21,8 @@ Date       : Jan-06-2020
 ## Syntax
 
 ```powershell
-wrapcommand [-File] 
-[-command_list_file_path] <String> [-output_folder_path] <String> [<CommonParameters>]  
+wrapcommand [-File] [-command_list_file_path] 
+<String> [-output_folder_path] <String> [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -36,7 +36,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -command_list_file_path :String
@@ -48,7 +47,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -output_folder_path :String
@@ -68,7 +66,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

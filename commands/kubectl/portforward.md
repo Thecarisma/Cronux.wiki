@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">portforward</p>
+# portforward
 
-<p style="text-align: center;" align="center">Listen on a port on the local machine and forward to pod port  </p>
+Listen on a port on the local machine and forward to pod port  
 
 ---
 
@@ -32,8 +32,8 @@ Name
 ## Syntax
 
 ```powershell
-portforward [-PodName] <String> 
-[-PodPort] <String> [-Single] [<CommonParameters>]  
+portforward [-PodName] <String> [-PodPort] <String> 
+[-Single] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -48,7 +48,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -PodPort :String
@@ -61,7 +60,6 @@ Position?                    2
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Single [:SwitchParameter]
@@ -82,7 +80,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">.\commands\filefolder </p>
+# commands/filefolder 
 
-<p style="text-align: center;" align="center">Content of .\commands\filefolder </p>
+Content of commands/filefolder 
 
 ---
 

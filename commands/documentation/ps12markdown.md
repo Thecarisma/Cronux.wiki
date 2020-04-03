@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">ps12markdown</p>
+# ps12markdown
 
-<p style="text-align: center;" align="center">  </p>
+  
 
 ---
 
@@ -23,8 +23,8 @@ shell
 ## Syntax
 
 ```powershell
-ps12markdown [-Path] <String> 
-[-OutputFolder] <String> [[-ProjectName] <String>] [-SkipHtml] [-SkipNotes] [-Silent] [-Recurse] [-Keep] [<CommonParameters>]  
+ps12markdown [-Path] <String> [-OutputFolder] 
+<String> [[-ProjectName] <String>] [-SkipHtml] [-SkipNotes] [-Silent] [-Recurse] [-Keep] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -39,7 +39,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -OutputFolder :String
@@ -52,7 +51,6 @@ Position?                    2
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -ProjectName :String
@@ -65,7 +63,6 @@ Position?                    3
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -SkipHtml [:SwitchParameter]
@@ -78,7 +75,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -SkipNotes [:SwitchParameter]
@@ -91,7 +87,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Silent [:SwitchParameter]
@@ -104,7 +99,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Recurse [:SwitchParameter]
@@ -117,7 +111,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Keep [:SwitchParameter]
@@ -138,7 +131,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

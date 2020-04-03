@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">superwatcher</p>
+# superwatcher
 
-<p style="text-align: center;" align="center">A PowerShell Script Server. Basically, it monitors a folder and when files appear in it, it takes some action on them.  </p>
+A PowerShell Script Server. Basically, it monitors a folder and when files appear in it, it takes some action on them.  
 
 ---
 
@@ -38,9 +38,9 @@ Brought to you by MOBZystems, Home of Tools
 ## Syntax
 
 ```powershell
-superwatcher [-Path] <String> 
-[[-Filter] <String>] [-Recurse] [-SkipHiddenFolder] [-CreatedAction <ScriptBlock>] [-DeletedAction <ScriptBlock>] 
-[-ChangedAction <ScriptBlock>] [-RenamedAction <ScriptBlock>] [-KeyboardTimeout <Int32>] [<CommonParameters>]  
+superwatcher [-Path] <String> [[-Filter] <String>] 
+[-Recurse] [-SkipHiddenFolder] [-CreatedAction <ScriptBlock>] [-DeletedAction <ScriptBlock>] [-ChangedAction 
+<ScriptBlock>] [-RenamedAction <ScriptBlock>] [-KeyboardTimeout <Int32>] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -55,7 +55,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Filter :String
@@ -68,7 +67,6 @@ Position?                    2
 Default value                *.*
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Recurse [:SwitchParameter]
@@ -81,7 +79,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -SkipHiddenFolder [:SwitchParameter]
@@ -94,7 +91,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -CreatedAction :ScriptBlock
@@ -107,7 +103,6 @@ Position?                    named
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -DeletedAction :ScriptBlock
@@ -120,7 +115,6 @@ Position?                    named
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -ChangedAction :ScriptBlock
@@ -133,7 +127,6 @@ Position?                    named
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -RenamedAction :ScriptBlock
@@ -146,7 +139,6 @@ Position?                    named
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -KeyboardTimeout :Int32
@@ -167,7 +159,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 
@@ -195,7 +186,8 @@ Write-Output "$(Get-Date -format 'yyyy-MM-dd HH:mm:ss') File '$($e.FullPath)' wa
 } -DeletedAction {
 Write-Output "$(Get-Date -format 'yyyy-MM-dd HH:mm:ss') File '$($e.FullPath)' was deleted"
 } -RenamedAction {
-Write-Output "$(Get-Date -format 'yyyy-MM-dd HH:mm:ss') File '$($e.OldFullPath)' was renamed to '$($e.FullPath)'"
+Write-Output "$(Get-Date -format 'yyyy-MM-dd HH:mm:ss') File '$($e.OldFullPath)' was renamed to 
+'$($e.FullPath)'"
 }
 The command will prints out the date and file name 
 anytime a file get deleted, created, changes or renamed 

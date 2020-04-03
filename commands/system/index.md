@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">.\commands\system </p>
+# commands/system 
 
-<p style="text-align: center;" align="center">Content of .\commands\system </p>
+Content of commands/system 
 
 ---
 

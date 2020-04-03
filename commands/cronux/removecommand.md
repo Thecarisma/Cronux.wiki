@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">removecommand</p>
+# removecommand
 
-<p style="text-align: center;" align="center">Remove a command from Cronux  </p>
+Remove a command from Cronux  
 
 ---
 
@@ -23,8 +23,8 @@ file and it powershell script are deleted also.
 ## Syntax
 
 ```powershell
-removecommand [[-CommandsToRemove] 
-<String>] [<CommonParameters>]  
+removecommand [[-CommandsToRemove] <String>] 
+[<CommonParameters>]  
 ```
 
 ## Parameters
@@ -47,7 +47,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

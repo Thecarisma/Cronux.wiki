@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">.\commands\crypto </p>
+# commands/crypto 
 
-<p style="text-align: center;" align="center">Content of .\commands\crypto </p>
+Content of commands/crypto 
 
 ---
 

@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">watcherb</p>
+# watcherb
 
-<p style="text-align: center;" align="center">Execute Windows Command prompt command when an event occur in a directory.  </p>
+Execute Windows Command prompt command when an event occur in a directory.  
 
 ---
 
@@ -59,7 +59,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -CommandToExecute :String
@@ -85,7 +84,6 @@ Position?                    2
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Create [:SwitchParameter]
@@ -98,7 +96,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Delete [:SwitchParameter]
@@ -111,7 +108,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Change [:SwitchParameter]
@@ -124,7 +120,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Rename [:SwitchParameter]
@@ -145,7 +140,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 
@@ -179,9 +173,9 @@ folder will be printed in the terminal.
 
     
 ```powershell
-watcherb "." "git add . && git commit -m \"\"{0} was {1}, writing watcherb command\"\"" -Rename -Delete -Change 
+watcherb "." "git add . && git commit -m \"\"{0} was {1}, writing watcherb command\"\"" -Rename -Delete 
 ```
- - -Create
+ - -Change -Create
     
 Executing this command in Windows Command prompt will add the changed 
 files and commit then in the git repository. Everytime a file 

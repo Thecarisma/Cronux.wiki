@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">docronux</p>
+# docronux
 
-<p style="text-align: center;" align="center">Generate documenation for Cronux  </p>
+Generate documenation for Cronux  
 
 ---
 
@@ -34,7 +34,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

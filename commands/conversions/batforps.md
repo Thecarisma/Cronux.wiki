@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">batforps</p>
+# batforps
 
-<p style="text-align: center;" align="center">  </p>
+  
 
 ---
 
@@ -21,8 +21,8 @@ Date       : Jan-06-2020
 ## Syntax
 
 ```powershell
-batforps [-Command] 
-[-powershell_script_path] <String> [-output_folder_path] <String> [-Absolute] [<CommonParameters>]  
+batforps [-Command] [-powershell_script_path] 
+<String> [-output_folder_path] <String> [-Absolute] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -36,7 +36,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -powershell_script_path :String
@@ -48,7 +47,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -output_folder_path :String
@@ -60,7 +58,6 @@ Position?                    2
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Absolute [:SwitchParameter]
@@ -80,7 +77,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

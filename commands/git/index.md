@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">.\commands\git </p>
+# commands/git 
 
-<p style="text-align: center;" align="center">Content of .\commands\git </p>
+Content of commands/git 
 
 ---
 

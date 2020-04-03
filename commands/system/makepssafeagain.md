@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">makepssafeagain</p>
+# makepssafeagain
 
-<p style="text-align: center;" align="center">Allow powershell to execute safe .ps1 files  </p>
+Allow powershell to execute safe .ps1 files  
 
 ---
 
@@ -37,7 +37,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

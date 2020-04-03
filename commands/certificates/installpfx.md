@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">installpfx</p>
+# installpfx
 
-<p style="text-align: center;" align="center">Install a pfx certificate into Cert:\LocalMachine\Root store.  </p>
+Install a pfx certificate into Cert:\LocalMachine\Root store.  
 
 ---
 
@@ -28,8 +28,8 @@ does not prompt a confirm dialog.
 ## Syntax
 
 ```powershell
-installpfx [-cert_path] <String> 
-[-password_] <Object> [<CommonParameters>]  
+installpfx [-cert_path] <String> [-password_] 
+<Object> [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -43,7 +43,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -password_ :Object
@@ -63,7 +62,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

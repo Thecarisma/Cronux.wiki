@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">.\commands\certificates </p>
+# commands/certificates 
 
-<p style="text-align: center;" align="center">Content of .\commands\certificates </p>
+Content of commands/certificates 
 
 ---
 

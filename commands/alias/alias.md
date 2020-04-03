@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">.\commands\alias </p>
+# commands/alias 
 
-<p style="text-align: center;" align="center">Content of .\commands\alias </p>
+Content of commands/alias 
 
 ---
 

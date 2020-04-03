@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">printhead</p>
+# printhead
 
-<p style="text-align: center;" align="center">Prints a sentence with a line printed at the top and bottom  </p>
+Prints a sentence with a line printed at the top and bottom  
 
 ---
 
@@ -29,8 +29,7 @@ the longest sentence in a single line.
 ## Syntax
 
 ```powershell
-printhead [[-args] <String[]>] 
-[<CommonParameters>]  
+printhead [[-args] <String[]>] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -52,7 +51,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

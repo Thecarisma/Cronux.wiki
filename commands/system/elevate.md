@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">elevate</p>
+# elevate
 
-<p style="text-align: center;" align="center">Start an application as Administrator  </p>
+Start an application as Administrator  
 
 ---
 
@@ -24,8 +24,8 @@ arguments are sent to the application.
 ## Syntax
 
 ```powershell
-elevate [[-App] <String>] 
-[[-ExtraArguments] <String[]>] [<CommonParameters>]  
+elevate [[-App] <String>] [[-ExtraArguments] 
+<String[]>] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -40,7 +40,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -ExtraArguments :String[]
@@ -61,7 +60,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

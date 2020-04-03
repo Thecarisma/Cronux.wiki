@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">getpods</p>
+# getpods
 
-<p style="text-align: center;" align="center">Find all pods in the current context or pods by it name or matching part of a pod name  </p>
+Find all pods in the current context or pods by it name or matching part of a pod name  
 
 ---
 
@@ -53,8 +53,8 @@ installed on the syetem to function.
 ## Syntax
 
 ```powershell
-getpods [[-PodName] <String>] [-Detail] 
-[-Single] [<CommonParameters>]  
+getpods [[-PodName] <String>] [-Detail] [-Single] 
+[<CommonParameters>]  
 ```
 
 ## Parameters
@@ -69,7 +69,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Detail [:SwitchParameter]
@@ -82,7 +81,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Single [:SwitchParameter]
@@ -103,7 +101,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">gitpull</p>
+# gitpull
 
-<p style="text-align: center;" align="center">Pull the latest update from the remote repository into your local repository.  </p>
+Pull the latest update from the remote repository into your local repository.  
 
 ---
 
@@ -27,8 +27,7 @@ specified the update from the branch will be pulled.
 ## Syntax
 
 ```powershell
-gitpull [[-Branch] <String>] 
-[<CommonParameters>]  
+gitpull [[-Branch] <String>] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -51,7 +50,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">installpfxx</p>
+# installpfxx
 
-<p style="text-align: center;" align="center">Install a pfx certificate to specified location.  </p>
+Install a pfx certificate to specified location.  
 
 ---
 
@@ -35,8 +35,8 @@ Cert:\LocalMachine\Root when working from CLI only.
 ## Syntax
 
 ```powershell
-installpfxx [-cert_path] <String> 
-[-password_] <String> [[-store_location] <String>] [<CommonParameters>]  
+installpfxx [-cert_path] <String> [-password_] 
+<String> [[-store_location] <String>] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -50,7 +50,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -password_ :String
@@ -62,7 +61,6 @@ Position?                    2
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -store_location :String
@@ -82,7 +80,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

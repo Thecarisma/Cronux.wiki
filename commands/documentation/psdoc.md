@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">psdoc</p>
+# psdoc
 
-<p style="text-align: center;" align="center">  </p>
+  
 
 ---
 
@@ -23,8 +23,8 @@ shell
 ## Syntax
 
 ```powershell
-psdoc [-Path] <String> 
-[-OutputFolder] <String> [-Silent] [-Recurse] [<CommonParameters>]  
+psdoc [-Path] <String> [-OutputFolder] <String> 
+[-Silent] [-Recurse] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -39,7 +39,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -OutputFolder :String
@@ -52,7 +51,6 @@ Position?                    2
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Silent [:SwitchParameter]
@@ -65,7 +63,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Recurse [:SwitchParameter]
@@ -86,7 +83,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

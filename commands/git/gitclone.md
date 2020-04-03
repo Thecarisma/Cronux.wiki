@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">gitclone</p>
+# gitclone
 
-<p style="text-align: center;" align="center">A shorthand script to clone a repository master or specified branch  </p>
+A shorthand script to clone a repository master or specified branch  
 
 ---
 
@@ -24,8 +24,8 @@ default if the branch name is not specified.
 ## Syntax
 
 ```powershell
-gitclone [-RepoUrl] <String> [[-Branch] 
-<String>] [<CommonParameters>]  
+gitclone [-RepoUrl] <String> [[-Branch] <String>] 
+[<CommonParameters>]  
 ```
 
 ## Parameters
@@ -39,7 +39,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Branch :String
@@ -59,7 +58,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

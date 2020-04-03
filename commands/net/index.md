@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">.\commands\net </p>
+# commands/net 
 
-<p style="text-align: center;" align="center">Content of .\commands\net </p>
+Content of commands/net 
 
 ---
 

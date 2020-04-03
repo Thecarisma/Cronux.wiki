@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">.\commands\kubectl </p>
+# commands/kubectl 
 
-<p style="text-align: center;" align="center">Content of .\commands\kubectl </p>
+Content of commands/kubectl 
 
 ---
 

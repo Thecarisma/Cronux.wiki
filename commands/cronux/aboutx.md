@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">aboutx</p>
+# aboutx
 
-<p style="text-align: center;" align="center">About Cronux  </p>
+About Cronux  
 
 ---
 
@@ -25,8 +25,8 @@ Most importantly this script holds the actual version of Cronux.
 ## Syntax
 
 ```powershell
-aboutx [-Version] [-Year] [-Author] 
-[-Licence] [<CommonParameters>]  
+aboutx [-Version] [-Year] [-Author] [-Licence] 
+[<CommonParameters>]  
 ```
 
 ## Parameters
@@ -40,7 +40,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Year [:SwitchParameter]
@@ -52,7 +51,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Author [:SwitchParameter]
@@ -64,7 +62,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Licence [:SwitchParameter]
@@ -84,7 +81,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

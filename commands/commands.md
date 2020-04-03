@@ -1,21 +1,20 @@
 
-# <p style="text-align: center;" align="center">.\commands </p>
+# commands 
 
-<p style="text-align: center;" align="center">Content of .\commands </p>
+Content of commands 
 
 ---
 
-- [kubectl](./kubectl)
-- [documentation](./documentation)
-- [filefolder](./filefolder)
+- [kubectl](.//kubectl)
+- [documentation](.//documentation)
+- [filefolder](.//filefolder)
 - [cronux](./Cronux)
-- [archive](./archive)
-- [alias](./alias)
-- [crypto](./crypto)
-- [system](./system)
-- [git](./git)
-- [net](./net)
-- [certificates](./certificates)
-- [others](./others)
-- [conversions](./conversions)
+- [alias](.//alias)
+- [crypto](.//crypto)
+- [system](.//system)
+- [git](.//git)
+- [net](.//net)
+- [certificates](.//certificates)
+- [others](.//others)
+- [conversions](.//conversions)
 

@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">kubecontext</p>
+# kubecontext
 
-<p style="text-align: center;" align="center">View and change the kubernetes configuration context  </p>
+View and change the kubernetes configuration context  
 
 ---
 
@@ -31,8 +31,8 @@ not be combined.
 ## Syntax
 
 ```powershell
-kubecontext [[-ContextName] <String>] 
-[-All] [-User] [-Users] [<CommonParameters>]  
+kubecontext [[-ContextName] <String>] [-All] [-User] 
+[-Users] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -47,7 +47,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -All [:SwitchParameter]
@@ -60,7 +59,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -User [:SwitchParameter]
@@ -73,7 +71,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Users [:SwitchParameter]
@@ -94,7 +91,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">gitpush</p>
+# gitpush
 
-<p style="text-align: center;" align="center">Add and commit all the edited file to git with the commit message as the variadic arguments without quotes  </p>
+Add and commit all the edited file to git with the commit message as the variadic arguments without quotes  
 
 ---
 
@@ -27,8 +27,7 @@ push to remote regardless of remote changes, use the
 ## Syntax
 
 ```powershell
-gitpush [[-args] <String[]>] 
-[<CommonParameters>]  
+gitpush [[-args] <String[]>] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -50,7 +49,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

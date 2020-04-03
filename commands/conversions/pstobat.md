@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">pstobat</p>
+# pstobat
 
-<p style="text-align: center;" align="center">  </p>
+  
 
 ---
 
@@ -21,8 +21,8 @@ Date       : Jan-06-2020
 ## Syntax
 
 ```powershell
-pstobat [[-batch_path] <String>] 
-[[-embed] <String>] [<CommonParameters>]  
+pstobat [[-batch_path] <String>] [[-embed] 
+<String>] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -36,7 +36,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -embed :String
@@ -56,7 +55,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

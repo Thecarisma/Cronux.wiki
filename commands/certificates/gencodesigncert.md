@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">gencodesigncert</p>
+# gencodesigncert
 
-<p style="text-align: center;" align="center">Generate a secure code signing certificate.  </p>
+Generate a secure code signing certificate.  
 
 ---
 
@@ -28,8 +28,8 @@ is generated.
 ## Syntax
 
 ```powershell
-gencodesigncert [-cert_name] 
-<String> [-expiry_year_] <Int32> [-output_folder_path] <String> [-password_] <String> [<CommonParameters>]  
+gencodesigncert [-cert_name] <String> 
+[-expiry_year_] <Int32> [-output_folder_path] <String> [-password_] <String> [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -43,7 +43,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -expiry_year_ :Int32
@@ -55,7 +54,6 @@ Position?                    2
 Default value                0
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -output_folder_path :String
@@ -67,7 +65,6 @@ Position?                    3
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -password_ :String
@@ -87,7 +84,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">podshell</p>
+# podshell
 
-<p style="text-align: center;" align="center">Enter a pod shell using it full name or select from matching pods.  </p>
+Enter a pod shell using it full name or select from matching pods.  
 
 ---
 
@@ -26,8 +26,7 @@ it can be downloaded from
 ## Syntax
 
 ```powershell
-podshell [-PodName] <String> 
-[<CommonParameters>]  
+podshell [-PodName] <String> [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -50,7 +49,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 

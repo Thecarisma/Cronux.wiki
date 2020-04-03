@@ -1,7 +1,7 @@
 
-# <p style="text-align: center;" align="center">watcher</p>
+# watcher
 
-<p style="text-align: center;" align="center">Execute powershell command when an event occur in a directory.  </p>
+Execute powershell command when an event occur in a directory.  
 
 ---
 
@@ -43,8 +43,8 @@ The command is executed in the monitored folder.
 ## Syntax
 
 ```powershell
-watcher [-FolderPath] <String> 
-[-CommandToExecute] <String> [-Create] [-Delete] [-Change] [-Rename] [<CommonParameters>]  
+watcher [-FolderPath] <String> [-CommandToExecute] 
+<String> [-Create] [-Delete] [-Change] [-Rename] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -59,7 +59,6 @@ Position?                    1
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -CommandToExecute :String
@@ -85,7 +84,6 @@ Position?                    2
 Default value                
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Create [:SwitchParameter]
@@ -98,7 +96,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Delete [:SwitchParameter]
@@ -111,7 +108,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Change [:SwitchParameter]
@@ -124,7 +120,6 @@ Position?                    named
 Default value                False
 Accept pipeline input?       false
 Accept wildcard characters?  false
-
 ```
 
 ### -Rename [:SwitchParameter]
@@ -145,7 +140,6 @@ This cmdlet supports the common parameters: Verbose, Debug,
 ErrorAction, ErrorVariable, WarningAction, WarningVariable,
 OutBuffer, PipelineVariable, and OutVariable. For more information, see 
 about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
-
 
 ## Inputs
 
