@@ -1,10 +1,9 @@
 
-# <p style="text-align: center;" align="center">.\Cronux </p>
+# Cronux 
 
-<p style="text-align: center;" align="center">Content of .\Cronux </p>
+Content of Cronux 
 
 ---
 
-- [dist](./dist)
-- [commands](./commands)
+- [commands](.//commands)
 
