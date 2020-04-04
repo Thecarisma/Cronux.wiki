@@ -5,7 +5,7 @@ Convert a markdown to reStructuredText using pandoc
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : markdown2rst.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -116,7 +116,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 markdown2rst file.md ./dist/
 ```
     
@@ -129,7 +129,7 @@ relative to the working dir.
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 markdown2rst ./md_doc/ ./md_rst/ -Recurse
 ```
     

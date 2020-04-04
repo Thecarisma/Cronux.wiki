@@ -5,7 +5,7 @@
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : ps12markdown.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -148,7 +148,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 ps12markdown .\ .\dist\Cronux.wiki\ -Recurse
 ```
     
@@ -160,7 +160,7 @@ ps12markdown .\ .\dist\Cronux.wiki\ -Recurse
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 
 ```
     

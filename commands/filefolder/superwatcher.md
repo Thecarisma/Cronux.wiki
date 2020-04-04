@@ -5,7 +5,7 @@ A PowerShell Script Server. Basically, it monitors a folder and when files appea
 
 ---
 
-```notes
+```
 File Name  : superwatcher.ps1
 Author     : MOBZystems
 Date       : Jul-15-2017
@@ -176,7 +176,7 @@ Events Script Blocks
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 superwatcher.ps1 C:\test\ -Recurse -CreatedAction {
 ```
     
@@ -199,7 +199,7 @@ in the folder C:\test\
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 superwatcher.ps1 C:\test\ -Recurse -DeletedAction {
 ```
     

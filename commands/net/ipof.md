@@ -5,7 +5,7 @@ List the ip addresses of a url
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : ipof.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -76,7 +76,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 ipof google.com
 ```
     
@@ -88,7 +88,7 @@ List all the ip addresses of Google url
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 ipof https://www.github.com
 ```
     

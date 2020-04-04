@@ -5,7 +5,7 @@ Listen on a port on the local machine and forward to pod port
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : portforward.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -97,7 +97,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 portforward mypod 7000:80
 ```
     
@@ -110,7 +110,7 @@ the index to select which port to forward it port.
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 portforward mypod-service-5d94df45ff-pnnn 7000:80
 ```
     

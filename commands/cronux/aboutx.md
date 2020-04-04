@@ -5,7 +5,7 @@ About Cronux
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : aboutx.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -98,7 +98,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 aboutx
 ```
     
@@ -110,7 +110,7 @@ Show about the Cronux application
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 
 ```
     

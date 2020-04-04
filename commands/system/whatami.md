@@ -5,7 +5,7 @@ Tell you what you are
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : whatami.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -51,7 +51,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 whatami
 ```
     

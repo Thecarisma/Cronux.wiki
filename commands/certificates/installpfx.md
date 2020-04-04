@@ -5,7 +5,7 @@ Install a pfx certificate into Cert:\LocalMachine\Root store.
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : installpfx.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -79,7 +79,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 installpfx ./Certificate.pfx password
 ```
     
@@ -91,7 +91,7 @@ Install the pfx Certificate into the system trusted location Cert:\LocalMachine\
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 installpfx ./Certificate2.pfx youshallnotpass
 ```
     

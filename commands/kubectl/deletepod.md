@@ -5,7 +5,7 @@ Delete a pod using it full name or select from matching pods.
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : deletepod.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -66,7 +66,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 deletepod mypod
 ```
     
@@ -79,7 +79,7 @@ the index to select which pod to delete.
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 deletepod mypod-service-5d94df45ff-pnnn
 ```
     

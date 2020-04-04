@@ -5,7 +5,7 @@ Convert string to base64
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : base64.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -97,7 +97,7 @@ Depends on switches
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 base64 "Normal String here" -WriteToFile
 ```
     
@@ -111,7 +111,7 @@ script was executed
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 base64s "Normal String here" -AndCopyToClipboard
 ```
     
@@ -124,7 +124,7 @@ base64 value to clipboard
 ##  EXAMPLE 3 
 
     
-```powershell
+```
 base64 "Normal String here" -ToJson
 ```
     

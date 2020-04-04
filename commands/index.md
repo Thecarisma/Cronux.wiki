@@ -9,6 +9,7 @@ Content of commands
 - [documentation](.//documentation)
 - [filefolder](.//filefolder)
 - [cronux](./Cronux)
+- [archive](.//archive)
 - [alias](.//alias)
 - [crypto](.//crypto)
 - [system](.//system)

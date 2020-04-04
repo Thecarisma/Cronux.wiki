@@ -5,7 +5,7 @@ A shorthand script to clone a repository master or specified branch
 
 ---
 
-```notes
+```
 File Name  : gitclone.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
 Date       : Mar-01-2020
@@ -75,7 +75,7 @@ git clone INFO
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 gitclone https://github.com/Thecarisma/Cronux.git
 ```
     
@@ -89,7 +89,7 @@ git clone https://github.com/Thecarisma/Cronux.git
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 gitclone https://github.com/Thecarisma/Cronux.git gh-pages
 ```
     

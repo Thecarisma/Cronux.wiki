@@ -5,7 +5,7 @@ View and change the kubernetes configuration context
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : kubecontext.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -106,7 +106,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 kubecontext
 ```
     
@@ -118,7 +118,7 @@ View the current context
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 kubecontext -All
 ```
     
@@ -130,7 +130,7 @@ List all the context in the configuration
 ##  EXAMPLE 3 
 
     
-```powershell
+```
 kubecontext test
 ```
     
@@ -142,7 +142,7 @@ Switch your kubernetes context to 'test'
 ##  EXAMPLE 4 
 
     
-```powershell
+```
 kubecontext prod
 ```
     

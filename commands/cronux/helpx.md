@@ -5,7 +5,7 @@
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : helpx.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -49,7 +49,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 
 ```
     
@@ -61,7 +61,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 
 ```
     

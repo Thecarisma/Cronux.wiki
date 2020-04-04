@@ -5,7 +5,7 @@ Update Cronux installation.
 
 ---
 
-```notes
+```
 File Name  : updatex.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
 Date       : Mar-09-2020
@@ -50,7 +50,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 updatex
 ```
     

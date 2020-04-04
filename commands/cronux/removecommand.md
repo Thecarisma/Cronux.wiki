@@ -5,7 +5,7 @@ Remove a command from Cronux
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : removecommand.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -64,7 +64,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 removecommand ls
 ```
     
@@ -76,7 +76,7 @@ Remove the ls.bat and ls.ps1 command.
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 removecommand ls ipof base64
 ```
     

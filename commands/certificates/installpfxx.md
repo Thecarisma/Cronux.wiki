@@ -5,7 +5,7 @@ Install a pfx certificate to specified location.
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : installpfxx.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -97,7 +97,7 @@ System.Security.Cryptography.X509Certificates.X509Certificate2
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 installpfxx ./Certificate.pfx password
 ```
     
@@ -111,7 +111,7 @@ which makes the certificate untrusted.
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 installpfxx ./Certificate.pfx password Cert:\CurrentUser\Root
 ```
     
@@ -124,7 +124,7 @@ location which is a path for secure certificate for the current user.
 ##  EXAMPLE 3 
 
     
-```powershell
+```
 installpfxx ./Certificate.pfx password Cert:\LocalMachine\Root
 ```
     

@@ -1,8 +1,9 @@
 
-# <p style="text-align: center;" align="center">.\commands\archive </p>
+# commands/archive 
 
-<p style="text-align: center;" align="center">Content of .\commands\archive </p>
+Content of commands/archive 
 
 ---
 
+- [extractx](./extractx)
 

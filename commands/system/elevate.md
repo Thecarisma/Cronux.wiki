@@ -5,7 +5,7 @@ Start an application as Administrator
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : elevate.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -77,7 +77,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 elevate notepad
 ```
     
@@ -89,7 +89,7 @@ Start the notepad app as Administrator
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 elevate cmd /k dir
 ```
     

@@ -5,7 +5,7 @@ Create a new file in the current directory
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : touch.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -61,7 +61,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 touch file.txt
 ```
     

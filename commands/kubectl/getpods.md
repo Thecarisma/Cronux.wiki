@@ -5,7 +5,7 @@ Find all pods in the current context or pods by it name or matching part of a po
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : getpods.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -118,7 +118,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 getpods
 ```
     
@@ -131,7 +131,7 @@ context the same way kubectl will prints it.
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 getpods mypod-service-5d94df45ff-pnnn
 ```
     
@@ -145,7 +145,7 @@ if found else nothing is printed out
 ##  EXAMPLE 3 
 
     
-```powershell
+```
 getpods mypod
 ```
     
@@ -160,7 +160,7 @@ will prints it
 ##  EXAMPLE 4 
 
     
-```powershell
+```
 getpods -Detail
 ```
     
@@ -173,7 +173,7 @@ of the Pod object in the current context.
 ##  EXAMPLE 5 
 
     
-```powershell
+```
 getpods -Detail mypod-service-5d94df45ff-pnnn
 ```
     
@@ -187,7 +187,7 @@ out
 ##  EXAMPLE 6 
 
     
-```powershell
+```
 getpods -Detail mypod
 ```
     

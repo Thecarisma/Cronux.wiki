@@ -5,7 +5,7 @@
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : batforps.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -94,7 +94,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 batforps ./commands/printhead.ps1 ./dist/
 ```
     
@@ -106,7 +106,7 @@ batforps ./commands/printhead.ps1 ./dist/
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 batforps -Command Set-Location ./dist/
 ```
     

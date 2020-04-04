@@ -5,7 +5,7 @@ Generate a secure code signing certificate.
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : gencodesigncert.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -112,7 +112,7 @@ System.Security.Cryptography.X509Certificates.X509Certificate2
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 gencodesigncert 'My Code Signer' 1 ./dist/ mypassword
 ```
     

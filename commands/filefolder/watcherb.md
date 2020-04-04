@@ -5,7 +5,7 @@ Execute Windows Command prompt command when an event occur in a directory.
 
 ---
 
-```notes
+```
 File Name  : watcherb.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
 Date       : Mar-12-2020
@@ -157,7 +157,7 @@ $CommandToExecute execution result
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 watcherb "." "echo {0}" -Rename -Delete -Change -Create
 ```
     
@@ -172,7 +172,7 @@ folder will be printed in the terminal.
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 watcherb "." "git add . && git commit -m \"\"{0} was {1}, writing watcherb command\"\"" -Rename -Delete 
 ```
  - -Change -Create
@@ -192,7 +192,7 @@ values
 ##  EXAMPLE 3 
 
     
-```powershell
+```
 watcherb -Rename -Delete -Change -Create
 ```
     

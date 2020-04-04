@@ -5,7 +5,7 @@ Allow powershell to execute safe .ps1 files
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : makepssafeagain.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -54,7 +54,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 makepssafeagain
 ```
     

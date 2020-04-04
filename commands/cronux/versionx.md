@@ -5,7 +5,7 @@ Get the current version of Cronux.
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : versionx.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -45,7 +45,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 installfolderx
 ```
     

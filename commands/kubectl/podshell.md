@@ -5,7 +5,7 @@ Enter a pod shell using it full name or select from matching pods.
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : podshell.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -66,7 +66,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 podshell mypod
 ```
     
@@ -79,7 +79,7 @@ the index to select which pod to enter it shell .
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 podshell mypod-service-5d94df45ff-pnnn
 ```
     

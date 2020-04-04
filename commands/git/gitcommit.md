@@ -5,7 +5,7 @@ Add and commit all the edited file to git with the commit message as the variadi
 
 ---
 
-```notes
+```
 File Name  : gitcommit.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
 Date       : Mar-30-2020
@@ -61,7 +61,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 gitcommit from here is the commit message
 ```
     

@@ -5,7 +5,7 @@ Add and commit all the edited file to git with the commit message as the variadi
 
 ---
 
-```notes
+```
 File Name  : gitpush.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
 Date       : Jan-03-2020
@@ -66,7 +66,7 @@ some text and analysis I don't need
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 gitpush from here is the commit message
 ```
     
@@ -81,7 +81,7 @@ git add .; git commit -m "from here is the commit message"; git push origin HEAD
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 gitpush
 ```
     

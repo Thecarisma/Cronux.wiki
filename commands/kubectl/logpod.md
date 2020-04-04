@@ -5,7 +5,7 @@ Tail a pod log
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : logpod.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -78,7 +78,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 logpod mypod
 ```
     
@@ -91,7 +91,7 @@ the index to select which pod to tail it log.
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 logpod mypod-service-5d94df45ff-pnnn
 ```
     
@@ -103,7 +103,7 @@ Tail the log of the pod mypod-service-5d94df45ff-pnnn.
 ##  EXAMPLE 3 
 
     
-```powershell
+```
 logpod mypod -NoTail
 ```
     
@@ -116,7 +116,7 @@ the index to select which pod to prints it log.
 ##  EXAMPLE 4 
 
     
-```powershell
+```
 logpod mypod-service-5d94df45ff-pnnn -NoTail
 ```
     

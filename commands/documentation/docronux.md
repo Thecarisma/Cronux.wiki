@@ -5,7 +5,7 @@ Generate documenation for Cronux
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : docronux.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -51,7 +51,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 docronux
 ```
     

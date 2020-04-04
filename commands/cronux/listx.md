@@ -5,7 +5,7 @@ List all the commands exported through Cronux
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : listx.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -63,7 +63,7 @@ All Cronux commands
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 listx
 ```
     
@@ -76,7 +76,7 @@ commands
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 listx -All
 ```
     

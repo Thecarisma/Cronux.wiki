@@ -5,7 +5,7 @@ Convert file to base64
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : base64.ps1
 Author     : Philip Mateescu - https://www.reddit.com/user/philipmat/
@@ -97,7 +97,7 @@ Depends on switches
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 base64 C:/path/to/file.extension -WriteToFile
 ```
     
@@ -111,7 +111,7 @@ extension '.base64'
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 base64 C:/path/to/file.extension -AndCopyToClipboard
 ```
     
@@ -124,7 +124,7 @@ base64 value to clipboard
 ##  EXAMPLE 3 
 
     
-```powershell
+```
 base64 C:/path/to/file.extension -ToJson
 ```
     

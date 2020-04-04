@@ -5,7 +5,7 @@ Execute a command in a pod using it full name or select from matching pods.
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : podexec.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -80,7 +80,7 @@ Commands Output
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 podexec mypod ls /
 ```
     
@@ -94,7 +94,7 @@ the index to select the pod. Then execute the command
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 podexec mypod-service-5d94df45ff-pnnn
 ```
     

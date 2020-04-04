@@ -5,7 +5,7 @@ Execute powershell command when an event occur in a directory.
 
 ---
 
-```notes
+```
 File Name  : watcher.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
 Date       : Mar-11-2020
@@ -157,7 +157,7 @@ $CommandToExecute execution result
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 watcher "." "Write-Output {0}" -Rename -Delete -Change -Create
 ```
     
@@ -172,7 +172,7 @@ folder will be printed in the terminal.
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 watcher "." "git add .; git commit -m `"{0} was {1}, fixing issues`"" -Rename -Delete -Change -Create
 ```
     
@@ -191,7 +191,7 @@ values
 ##  EXAMPLE 3 
 
     
-```powershell
+```
 watcher -Rename -Delete -Change -Create
 ```
     

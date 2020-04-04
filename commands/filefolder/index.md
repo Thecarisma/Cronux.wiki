@@ -5,9 +5,8 @@ Content of commands/filefolder
 
 ---
 
-- [extractx](./extractx)
+- [watcher](./watcher)
 - [touch](./touch)
 - [superwatcher](./superwatcher)
 - [watcherb](./watcherb)
-- [watcher](./watcher)
 

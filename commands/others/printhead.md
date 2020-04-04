@@ -5,7 +5,7 @@ Prints a sentence with a line printed at the top and bottom
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : printhead.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -68,7 +68,7 @@ The sentence with line printed above and below it
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 printhead this is a sentence
 ```
     
@@ -83,7 +83,7 @@ this is a sentence
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 printhead this is a very very `nlong line I can see that
 ```
     

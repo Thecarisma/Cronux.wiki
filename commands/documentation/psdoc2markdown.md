@@ -5,7 +5,7 @@
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : markdownpsdoc.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -154,7 +154,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 markdownpsdoc .\dist\cronux_doc\commands\gencert.psdoc .\dist\cronux_markdown\
 ```
     
@@ -166,7 +166,7 @@ markdownpsdoc .\dist\cronux_doc\commands\gencert.psdoc .\dist\cronux_markdown\
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 
 ```
     

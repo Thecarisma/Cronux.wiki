@@ -5,7 +5,7 @@ Allow powershell to execute unsigned .ps1 files without any warning
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : makepsunsafe.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -59,7 +59,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 makepsunsafe
 ```
     

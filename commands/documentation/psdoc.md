@@ -5,7 +5,7 @@
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : psdoc.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -100,7 +100,7 @@ System.String
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 psdoc .\ .\dist\cronux_doc\ -Recurse
 ```
     
@@ -112,7 +112,7 @@ psdoc .\ .\dist\cronux_doc\ -Recurse
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 
 ```
     

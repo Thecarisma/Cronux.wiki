@@ -5,7 +5,7 @@
 
 ---
 
-```notes
+```
 Version    : 1.0
 File Name  : buildcronux.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
@@ -72,7 +72,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 Cronux buildcronux  ./commands/ ./dist/build/
 ```
     
@@ -84,7 +84,7 @@ Cronux buildcronux  ./commands/ ./dist/build/
 ##  EXAMPLE 2 
 
     
-```powershell
+```
 
 ```
     

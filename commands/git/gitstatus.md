@@ -5,7 +5,7 @@ Check the status of a repository.
 
 ---
 
-```notes
+```
 File Name  : gitstatus.ps1
 Author     : Adewale Azeez - azeezadewale98@gmail.com
 Date       : Mar-09-2020
@@ -50,7 +50,7 @@ git status INFO
 ##  EXAMPLE 1 
 
     
-```powershell
+```
 gitstatus
 ```
     
