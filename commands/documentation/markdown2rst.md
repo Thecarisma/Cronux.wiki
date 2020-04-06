@@ -28,7 +28,7 @@ of a markdown file.
 
 ```powershell
 markdown2rst [-MdPath] <String> [-OutputFolder] 
-<String> [-Recurse] [-Silent] [-FormatInternalLink] [<CommonParameters>]  
+<String> [-Recurse] [-Silent] [-FilterRst] [<CommonParameters>]  
 ```
 
 ## Parameters
@@ -81,7 +81,7 @@ Accept pipeline input?       false
 Accept wildcard characters?  false
 ```
 
-### -FormatInternalLink [:SwitchParameter]
+### -FilterRst [:SwitchParameter]
 
 format relative link to properly locate file in documentation
 
