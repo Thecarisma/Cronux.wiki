@@ -33,13 +33,13 @@ removecommand [[-CommandsToRemove] <String>]
 
 The command to remove
 
-```powershell
-Required?                    false
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -89,7 +89,7 @@ base64.bat and base64.ps1 commands.
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
+- https://thecarisma.github.io/Cronux
 
 
 

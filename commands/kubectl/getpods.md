@@ -27,7 +27,7 @@ an instance of the Pod Object below for each of the
 pod.
     
 Pod Object
- - ----------
+- ----------
 {
 Name
 Ready
@@ -63,37 +63,37 @@ getpods [[-PodName] <String>] [-Detail] [-Single]
 
 the full pod name or matching part of name
 
-```powershell
-Required?                    false
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Detail [:SwitchParameter]
 
 this returns as array of the Pod class that can be iterated
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Single [:SwitchParameter]
 
 get only the first pod that matches the name
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -201,8 +201,8 @@ printed in the terminal
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://kubernetes.io/docs/reference/kubectl
+- https://thecarisma.github.io/Cronux
+- https://kubernetes.io/docs/reference/kubectl
 
 
 

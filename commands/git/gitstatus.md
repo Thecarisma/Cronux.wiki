@@ -64,8 +64,8 @@ git status
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://git-scm.com/docs/git-status
+- https://thecarisma.github.io/Cronux
+- https://git-scm.com/docs/git-status
 
 
 

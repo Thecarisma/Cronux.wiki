@@ -37,61 +37,61 @@ markdown2rst [-MdPath] <String> [-OutputFolder]
 
 The path to the markdown file or folder to convert to reStructuredText
 
-```powershell
-Required?                    true
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -OutputFolder :String
 
 the folder to put generated reStructuredText
 
-```powershell
-Required?                    true
-Position?                    2
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  2
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Recurse [:SwitchParameter]
 
 generate reStructuredText in subfolders?
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Silent [:SwitchParameter]
 
 whether to print anything to the console
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -FilterRst [:SwitchParameter]
 
 format relative link to properly locate file in documentation
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -143,7 +143,7 @@ folder ./md_rst/.
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
+- https://thecarisma.github.io/Cronux
 
 
 

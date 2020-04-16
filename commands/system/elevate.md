@@ -34,25 +34,25 @@ elevate [[-App] <String>] [[-ExtraArguments]
 
 The application to run as Administrator
 
-```powershell
-Required?                    false
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -ExtraArguments :String[]
 
 The arguments to pass to the application
 
-```powershell
-Required?                    false
-Position?                    2
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  2
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -102,7 +102,7 @@ and run the command 'dir'.
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
+- https://thecarisma.github.io/Cronux
 
 
 

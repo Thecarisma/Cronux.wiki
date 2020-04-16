@@ -32,13 +32,13 @@ touch [[-FileName] <String>] [<CommonParameters>]
 
 the name of the file to create
 
-```powershell
-Required?                    false
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -73,7 +73,7 @@ Creates the file file.txt in the current folder
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
+- https://thecarisma.github.io/Cronux
 
 
 

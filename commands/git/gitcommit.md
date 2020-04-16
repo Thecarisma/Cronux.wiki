@@ -30,13 +30,13 @@ gitcommit [-args] <String[]> [<CommonParameters>]
 ### -args :String[]
 
 
-```powershell
-Required?                    true
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -76,9 +76,9 @@ git add .; git commit -m "from here is the commit message";
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://git-scm.com/docs/git-add
- - https://git-scm.com/docs/git-commit
+- https://thecarisma.github.io/Cronux
+- https://git-scm.com/docs/git-add
+- https://git-scm.com/docs/git-commit
 
 
 

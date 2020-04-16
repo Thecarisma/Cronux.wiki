@@ -31,24 +31,24 @@ extractx [-export_list_path] <String> [-Application]
 ### -export_list_path :String
 
 
-```powershell
-Required?                    true
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Application [:SwitchParameter]
 
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -97,7 +97,7 @@ extractx ./ExportList.txt
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
+- https://thecarisma.github.io/Cronux
 
 
 

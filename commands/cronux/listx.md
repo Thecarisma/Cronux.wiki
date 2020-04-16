@@ -32,13 +32,13 @@ listx [-All] [<CommonParameters>]
 ### -All [:SwitchParameter]
 
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -88,7 +88,7 @@ List all the commands over 2000 commands
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
+- https://thecarisma.github.io/Cronux
 
 
 

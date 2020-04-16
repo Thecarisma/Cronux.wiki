@@ -17,7 +17,7 @@ Date       : March-30-2020
 Tail and follow a pod log.
 Kubectl is required for this command to work, 
 it can be downloaded from 
- - https://kubernetes.io/docs/tasks/tools/install-kubectl/
+- https://kubernetes.io/docs/tasks/tools/install-kubectl/
     
 
   
@@ -35,25 +35,25 @@ logpod [-PodName] <String> [-NoTail]
 
 the full pod name or matching part of pod name
 
-```powershell
-Required?                    true
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -NoTail [:SwitchParameter]
 
 only print the log do not tail
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -129,8 +129,8 @@ in stdout.
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://kubernetes.io/docs/reference/kubectl
+- https://thecarisma.github.io/Cronux
+- https://kubernetes.io/docs/reference/kubectl
 
 
 

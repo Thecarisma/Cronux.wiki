@@ -33,46 +33,46 @@ base64s [-InputString] <String> [-ToJson]
 ### -InputString :String
 
 
-```powershell
-Required?                    true
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -ToJson [:SwitchParameter]
 
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -AndCopyToClipboard [:SwitchParameter]
 
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -WriteToFile [:SwitchParameter]
 
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -137,9 +137,9 @@ valid JSON object of the base64 value
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://philipm.at/2018/base64_in_powershell.html
- - https://www.reddit.com/r/PowerShell/comments/800jnc/converttobase64_encodes_files_to_base64/
+- https://thecarisma.github.io/Cronux
+- https://philipm.at/2018/base64_in_powershell.html
+- https://www.reddit.com/r/PowerShell/comments/800jnc/converttobase64_encodes_files_to_base64/
 
 
 

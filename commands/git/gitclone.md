@@ -33,24 +33,24 @@ gitclone [-RepoUrl] <String> [[-Branch] <String>]
 ### -RepoUrl :String
 
 
-```powershell
-Required?                    true
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Branch :String
 
 
-```powershell
-Required?                    false
-Position?                    2
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  2
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -103,8 +103,8 @@ git clone -b gh-pages https://github.com/Thecarisma/Cronux.git
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://git-scm.com/docs/git-clone
+- https://thecarisma.github.io/Cronux
+- https://git-scm.com/docs/git-clone
 
 
 

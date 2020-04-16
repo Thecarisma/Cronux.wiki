@@ -30,7 +30,7 @@ the event handlers.
     
 Start-FileSystemWatcher.ps1 - File System Watcher in Powershell.
 Brought to you by MOBZystems, Home of Tools
- - https://www.mobzystems.com/code/using-a-filesystemwatcher-from-powershell/
+- https://www.mobzystems.com/code/using-a-filesystemwatcher-from-powershell/
     
 
   
@@ -49,109 +49,109 @@ superwatcher [-Path] <String> [[-Filter] <String>]
 
 The path to monitor
 
-```powershell
-Required?                    true
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Filter :String
 
 Monitor these files (a wildcard)
 
-```powershell
-Required?                    false
-Position?                    2
-Default value                *.*
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  2
+Default value                |  *.*
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Recurse [:SwitchParameter]
 
 Monitor subdirectories?
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -SkipHiddenFolder [:SwitchParameter]
 
 Monitor hidden folder, true by default
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -CreatedAction :ScriptBlock
 
 Execute ths block on Created
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -DeletedAction :ScriptBlock
 
 Execute ths block on Deleted
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -ChangedAction :ScriptBlock
 
 Execute ths block on Changed
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -RenamedAction :ScriptBlock
 
 Execute ths block on Renamed
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -KeyboardTimeout :Int32
 
 Check for ESC every ... seconds
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                -1
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  -1
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -214,9 +214,9 @@ anytime a file get deleted in the folder C:\test\
     
 ## Related links
 
- - https://www.mobzystems.com/code/using-a-filesystemwatcher-from-powershell/
- - https://thecarisma.github.io/Cronux
- - https://thecarisma.github.io/Cronux/commands/filesystem/superwatcher.html
+- https://www.mobzystems.com/code/using-a-filesystemwatcher-from-powershell/
+- https://thecarisma.github.io/Cronux
+- https://thecarisma.github.io/Cronux/commands/filesystem/superwatcher.html
 
 
 

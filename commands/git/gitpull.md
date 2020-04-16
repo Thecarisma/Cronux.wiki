@@ -36,13 +36,13 @@ gitpull [[-Branch] <String>] [<CommonParameters>]
 
 The optional branch to pull from
 
-```powershell
-Required?                    false
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -95,8 +95,8 @@ git clone -b gh-pages https://github.com/Thecarisma/Cronux.git
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://git-scm.com/docs/git-pull
+- https://thecarisma.github.io/Cronux
+- https://git-scm.com/docs/git-pull
 
 
 

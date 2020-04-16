@@ -37,46 +37,46 @@ gencodesigncert [-cert_name] <String>
 ### -cert_name :String
 
 
-```powershell
-Required?                    true
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -expiry_year_ :Int32
 
 
-```powershell
-Required?                    true
-Position?                    2
-Default value                0
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  2
+Default value                |  0
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -output_folder_path :String
 
 
-```powershell
-Required?                    true
-Position?                    3
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  3
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -password_ :String
 
 
-```powershell
-Required?                    true
-Position?                    4
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  4
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -129,10 +129,10 @@ expires after 1 years.
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://dev.to/iamthecarisma/managing-certificates-through-powershell-2ok0
- - https://docs.microsoft.com/en-us/windows/win32/seccrypto/system-store-locations
- - https://docs.microsoft.com/en-us/windows/win32/seccrypto/digital-certificates
+- https://thecarisma.github.io/Cronux
+- https://dev.to/iamthecarisma/managing-certificates-through-powershell-2ok0
+- https://docs.microsoft.com/en-us/windows/win32/seccrypto/system-store-locations
+- https://docs.microsoft.com/en-us/windows/win32/seccrypto/digital-certificates
 
 
 

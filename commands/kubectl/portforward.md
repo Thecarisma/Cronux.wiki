@@ -18,10 +18,10 @@ Listen on a port on the local machine and
 forward to pod port.
 Kubectl is required for this command to work, 
 it can be downloaded from 
- - https://kubernetes.io/docs/tasks/tools/install-kubectl/
+- https://kubernetes.io/docs/tasks/tools/install-kubectl/
     
 MinPod Object
- - ----------
+- ----------
 {
 Name
 }
@@ -42,37 +42,37 @@ portforward [-PodName] <String> [-PodPort] <String>
 
 the full pod name or matching part of pod name
 
-```powershell
-Required?                    true
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -PodPort :String
 
 the forwarded-port:podport
 
-```powershell
-Required?                    true
-Position?                    2
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  2
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Single [:SwitchParameter]
 
 get only the first pod that matches the name
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -115,7 +115,7 @@ portforward mypod-service-5d94df45ff-pnnn 7000:80
 ```
     
 Forward the pod 'mypod-service-5d94df45ff-pnnn' port 
- - 80 to localhost on port 7000.
+- 80 to localhost on port 7000.
     
     
     
@@ -123,8 +123,8 @@ Forward the pod 'mypod-service-5d94df45ff-pnnn' port
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://kubernetes.io/docs/reference/kubectl
+- https://thecarisma.github.io/Cronux
+- https://kubernetes.io/docs/reference/kubectl
 
 
 

@@ -21,10 +21,10 @@ that changes.
 The command accept four swicth to indicate the type of 
 event that should trigger the powershell command. The 
 events switch are: 
- - -Create : triggers the command when a file/folder is created
- - -Delete : triggers the command when a file/folder id deleted
- - -Change : triggers the command when a file/folder changes
- - -Rename : triggers the command when a file/folder name changes
+- -Create : triggers the command when a file/folder is created
+- -Delete : triggers the command when a file/folder id deleted
+- -Change : triggers the command when a file/folder changes
+- -Rename : triggers the command when a file/folder name changes
     
 One or the combination or all the of the event switch can be 
 specified. 
@@ -53,13 +53,13 @@ watcher [-FolderPath] <String> [-CommandToExecute]
 
 the folder to monitor
 
-```powershell
-Required?                    true
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -CommandToExecute :String
 
@@ -67,72 +67,72 @@ the command to execute when an event occur
 the command accepted is powershell for batch 
 command call 'watcherb'
 you following variables index are set for the command 
- - 0 - file name only
- - 1 - the event name
- - 2 - formated date
- - 3 - the file path relative to the monitored folder
- - 4 - the full file path
+- 0 - file name only
+- 1 - the event name
+- 2 - formated date
+- 3 - the file path relative to the monitored folder
+- 4 - the full file path
 
 e.g to print out the name of the file that change
 Write-Output {0}
 e.g to print out the name and date of the file that change
 Write-Output Name={0}, Date={2}
 
-```powershell
-Required?                    true
-Position?                    2
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  2
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Create [:SwitchParameter]
 
 The swicth that indicate whether to fire the command on create
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Delete [:SwitchParameter]
 
 The swicth that indicate whether to fire the command on delete
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Change [:SwitchParameter]
 
 The swicth that indicate whether to fire the command on change
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Rename [:SwitchParameter]
 
 The swicth that indicate whether to fire the command on rename
 
-```powershell
-Required?                    false
-Position?                    named
-Default value                False
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  named
+Default value                |  False
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -205,10 +205,10 @@ to escape the CommandToExecute.
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://www.mobzystems.com/code/using-a-filesystemwatcher-from-powershell/
- - https://thecarisma.github.io/Cronux/commands/filesystem/superwatcher.html
- - https://thecarisma.github.io/Cronux/commands/filesystem/watcher.html
+- https://thecarisma.github.io/Cronux
+- https://www.mobzystems.com/code/using-a-filesystemwatcher-from-powershell/
+- https://thecarisma.github.io/Cronux/commands/filesystem/superwatcher.html
+- https://thecarisma.github.io/Cronux/commands/filesystem/watcher.html
 
 
 

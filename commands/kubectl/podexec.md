@@ -18,7 +18,7 @@ Execute a command in a pod using it full name or select from
 matching pods.
 Kubectl is required for this command to work, 
 it can be downloaded from 
- - https://kubernetes.io/docs/tasks/tools/install-kubectl/
+- https://kubernetes.io/docs/tasks/tools/install-kubectl/
     
 The commands after the pod name are executed.
     
@@ -38,24 +38,24 @@ podexec [-PodName] <String> -Commands <String[]>
 
 the full pod name or matching part of pod name
 
-```powershell
-Required?                    true
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### -Commands :String[]
 
 
-```powershell
-Required?                    true
-Position?                    named
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  named
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -108,8 +108,8 @@ current context.
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://kubernetes.io/docs/reference/kubectl
+- https://thecarisma.github.io/Cronux
+- https://kubernetes.io/docs/reference/kubectl
 
 
 

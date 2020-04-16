@@ -63,8 +63,8 @@ latest version
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://thecarisma.github.io/Cronux/commands/updatex.html
+- https://thecarisma.github.io/Cronux
+- https://thecarisma.github.io/Cronux/commands/updatex.html
 
 
 

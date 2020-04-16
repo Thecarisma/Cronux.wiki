@@ -73,7 +73,7 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
+- https://thecarisma.github.io/Cronux
 
 
 

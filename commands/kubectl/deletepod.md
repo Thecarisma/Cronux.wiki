@@ -18,7 +18,7 @@ Delete a pod using it full name or select from
 matching pods.
 Kubectl is required for this command to work, 
 it can be downloaded from 
- - https://kubernetes.io/docs/tasks/tools/install-kubectl/
+- https://kubernetes.io/docs/tasks/tools/install-kubectl/
     
 
   
@@ -35,13 +35,13 @@ deletepod [-PodName] <String> [<CommonParameters>]
 
 the full pod name or matching part of pod name
 
-```powershell
-Required?                    true
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  true
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -92,8 +92,8 @@ in the current context.
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://kubernetes.io/docs/reference/kubectl
+- https://thecarisma.github.io/Cronux
+- https://kubernetes.io/docs/reference/kubectl
 
 
 

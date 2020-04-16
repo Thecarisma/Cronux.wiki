@@ -35,13 +35,13 @@ gitpush [[-args] <String[]>] [<CommonParameters>]
 ### -args :String[]
 
 
-```powershell
-Required?                    false
-Position?                    1
-Default value                
-Accept pipeline input?       false
-Accept wildcard characters?  false
-```
+attr | value
+---- | -----
+Required?                    |  false
+Position?                    |  1
+Default value                |  
+Accept pipeline input?       |  false
+Accept wildcard characters?  |  false
 
 ### CommonParameters
 
@@ -94,10 +94,10 @@ git add .; git commit -m ""; git push origin HEAD
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
- - https://git-scm.com/docs/git-add
- - https://git-scm.com/docs/git-commit
- - https://git-scm.com/docs/git-push
+- https://thecarisma.github.io/Cronux
+- https://git-scm.com/docs/git-add
+- https://git-scm.com/docs/git-commit
+- https://git-scm.com/docs/git-push
 
 
 

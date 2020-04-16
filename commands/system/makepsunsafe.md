@@ -71,7 +71,7 @@ Allow powershell to execute unsigned .ps1
     
 ## Related links
 
- - https://thecarisma.github.io/Cronux
+- https://thecarisma.github.io/Cronux
 
 
 
