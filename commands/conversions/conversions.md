@@ -6,6 +6,7 @@ Content of commands/conversions
 ---
 
 - [pstobat](./pstobat)
-- [batforps](./batforps)
 - [wrapcommand](./wrapcommand)
+- [batforps](./batforps)
+- [shforps](./shforps)
 
