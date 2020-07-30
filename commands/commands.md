@@ -15,6 +15,7 @@ Content of commands
 - [system](.//system)
 - [git](.//git)
 - [net](.//net)
+- [interactive](.//interactive)
 - [certificates](.//certificates)
 - [others](.//others)
 - [conversions](.//conversions)
