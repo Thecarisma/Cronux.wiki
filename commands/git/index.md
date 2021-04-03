@@ -11,7 +11,8 @@ Content of commands/git
 - [gitstatus](./gitstatus)
 - [gitpush](./gitpush)
 - [gitbranch](./gitbranch)
-- [gitcommit](./gitcommit)
+- [gitcommitwd](./gitcommitwd)
 - [gitpull](./gitpull)
 - [gitfpush](./gitfpush)
+- [gitcommit](./gitcommit)
 
