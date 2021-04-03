@@ -1,7 +1,7 @@
 
 # gitcommitwd
 
-Add and commit all the edited file to git with the commit message as the variadic arguments without quotes  
+Commit or ammend a commit with a custom date.  
 
 ---
 
@@ -13,8 +13,11 @@ Date       : Mar-30-2020
 
 ---
     
-A short compact command to quickly add all edited files 
-to a commit with the commit messages.
+Commit with a custom date. To commit in the past set the 
+day value to - number of days in past. E.g. to commit 
+- 3 days ago set the Day value to -3.
+Add and commit all the edited file to git with the 
+commit message as the variadic arguments without quotes
     
 
   
@@ -70,7 +73,9 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 
 ## Inputs
 
-[System.String[]]
+[int]
+[switch]
+System.String[]]
     
     
 ## Outputs
@@ -85,13 +90,30 @@ about_CommonParameters (https:/go.microsoft.com/fwlink/?LinkID=113216).
 
     
 ```
-gitcommit from here is the commit message
+gitcommit 0 -Amend from here is the commit message
+```
+    
+your last commit will be ammended with the message 
+"from here is the commit message" The command is 
+equivalent to 
+git add .; git commit --amend -m "from here is the commit message";
+    
+    
+    
+    
+##  EXAMPLE 2 
+
+    
+```
+gitcommit -3 from here is the commit message
 ```
     
 your changes will be commit with the message 
-"from here is the commit message". The command is 
-equivalent to 
-git add .; git commit -m "from here is the commit message";
+"from here is the commit message" plus the 
+author and commit date will be set to 3 days ago.
+The command is equivalent to 
+git add .; GIT_AUTHOR_DATE='Sun Feb 21 10:03:02 2021 -0400' GIT_COMMITTER_DATE='Sun Feb 21 10:03:02 2021 -0400' 
+git commit -m "from here is the commit message";
     
     
     
