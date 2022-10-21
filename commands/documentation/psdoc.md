@@ -8,7 +8,7 @@
 ```
 Version    : 1.0
 File Name  : psdoc.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : March-12-2020
 ```
 
@@ -23,8 +23,8 @@ shell
 ## Syntax
 
 ```powershell
-psdoc [-Path] <String> [-OutputFolder] <String> 
-[-Silent] [-Recurse] [<CommonParameters>]  
+psdoc [-Path] <String> [-OutputFolder] <String> [-Silent] [-Recurse] 
+[<CommonParameters>]  
 ```
 
 ## Parameters

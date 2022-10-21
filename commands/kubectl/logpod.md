@@ -8,7 +8,7 @@ Tail a pod log
 ```
 Version    : 1.0
 File Name  : logpod.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : March-30-2020
 ```
 
@@ -25,8 +25,7 @@ it can be downloaded from
 ## Syntax
 
 ```powershell
-logpod [-PodName] <String> [-NoTail] 
-[<CommonParameters>]  
+logpod [-PodName] <String> [-NoTail] [<CommonParameters>]  
 ```
 
 ## Parameters

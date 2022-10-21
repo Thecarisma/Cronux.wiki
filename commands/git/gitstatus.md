@@ -7,7 +7,7 @@ Check the status of a repository.
 
 ```
 File Name  : gitstatus.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Mar-09-2020
 ```
 

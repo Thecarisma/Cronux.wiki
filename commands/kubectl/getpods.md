@@ -8,7 +8,7 @@ Find all pods in the current context or pods by it name or matching part of a po
 ```
 Version    : 1.0
 File Name  : getpods.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : March-25-2020
 ```
 
@@ -53,8 +53,7 @@ installed on the syetem to function.
 ## Syntax
 
 ```powershell
-getpods [[-PodName] <String>] [-Detail] [-Single] 
-[<CommonParameters>]  
+getpods [[-PodName] <String>] [-Detail] [-Single] [<CommonParameters>]  
 ```
 
 ## Parameters

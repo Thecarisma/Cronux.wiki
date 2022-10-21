@@ -5,9 +5,10 @@ Content of commands/system
 
 ---
 
-- [close](./close)
-- [elevate](./elevate)
 - [makepssafeagain](./makepssafeagain)
-- [makepsunsafe](./makepsunsafe)
+- [elevate](./elevate)
 - [whatami](./whatami)
+- [makepsunsafe](./makepsunsafe)
+- [close](./close)
+- [timex](./timex)
 

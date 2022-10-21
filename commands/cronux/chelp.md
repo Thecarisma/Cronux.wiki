@@ -8,7 +8,7 @@ Alias for helpx
 ```
 Version    : 1.0
 File Name  : chelp.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Jan-03-2020
 ```
 

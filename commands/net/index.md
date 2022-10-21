@@ -5,6 +5,7 @@ Content of commands/net
 
 ---
 
-- [wdetail](./wdetail)
 - [ipof](./ipof)
+- [serve](./serve)
+- [wdetail](./wdetail)
 

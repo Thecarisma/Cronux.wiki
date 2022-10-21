@@ -8,7 +8,7 @@ Listen on a port on the local machine and forward to pod port
 ```
 Version    : 1.0
 File Name  : portforward.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : March-30-2020
 ```
 
@@ -32,8 +32,8 @@ Name
 ## Syntax
 
 ```powershell
-portforward [-PodName] <String> [-PodPort] <String> 
-[-Single] [<CommonParameters>]  
+portforward [-PodName] <String> [-PodPort] <String> [-Single] 
+[<CommonParameters>]  
 ```
 
 ## Parameters

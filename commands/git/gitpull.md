@@ -7,7 +7,7 @@ Pull the latest update from the remote repository into your local repository.
 
 ```
 File Name  : gitpull.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Mar-02-2020
 ```
 

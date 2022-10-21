@@ -8,7 +8,7 @@ Install a pfx certificate into Cert:\LocalMachine\Root store.
 ```
 Version    : 1.0
 File Name  : installpfx.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Jan-09-2020
 ```
 
@@ -28,8 +28,8 @@ does not prompt a confirm dialog.
 ## Syntax
 
 ```powershell
-installpfx [-cert_path] <String> [-password_] 
-<Object> [<CommonParameters>]  
+installpfx [-cert_path] <String> [-password_] <Object> 
+[<CommonParameters>]  
 ```
 
 ## Parameters

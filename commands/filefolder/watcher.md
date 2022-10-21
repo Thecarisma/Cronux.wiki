@@ -7,7 +7,7 @@ Execute powershell command when an event occur in a directory.
 
 ```
 File Name  : watcher.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Mar-11-2020
 ```
 
@@ -43,8 +43,8 @@ The command is executed in the monitored folder.
 ## Syntax
 
 ```powershell
-watcher [-FolderPath] <String> [-CommandToExecute] 
-<String> [-Create] [-Delete] [-Change] [-Rename] [<CommonParameters>]  
+watcher [-FolderPath] <String> [-CommandToExecute] <String> [-Create] 
+[-Delete] [-Change] [-Rename] [<CommonParameters>]  
 ```
 
 ## Parameters

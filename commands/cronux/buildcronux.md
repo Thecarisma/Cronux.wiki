@@ -8,7 +8,7 @@
 ```
 Version    : 1.0
 File Name  : buildcronux.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Jan-06-2020
 ```
 
@@ -21,8 +21,8 @@ Date       : Jan-06-2020
 ## Syntax
 
 ```powershell
-buildcronux [-cronux_path] <String> 
-[-output_folder_path] <String> [<CommonParameters>]  
+buildcronux [-cronux_path] <String> [-output_folder_path] <String> 
+[<CommonParameters>]  
 ```
 
 ## Parameters

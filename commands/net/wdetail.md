@@ -8,7 +8,7 @@ View the full detail of a saved wifi networks
 ```
 Version    : 1.0
 File Name  : wdetail.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : May-20-2020
 ```
 
@@ -30,8 +30,8 @@ to show.
 ## Syntax
 
 ```powershell
-wdetail [[-Name] <String>] [-Password] [-Type] [-Version] 
-[-Authentication] [-Cipher] [<CommonParameters>]  
+wdetail [[-Name] <String>] [-Password] [-Type] [-Version] [-Authentication] 
+[-Cipher] [<CommonParameters>]  
 ```
 
 ## Parameters

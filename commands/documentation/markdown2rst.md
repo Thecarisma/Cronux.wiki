@@ -8,7 +8,7 @@ Convert a markdown to reStructuredText using pandoc
 ```
 Version    : 1.0
 File Name  : markdown2rst.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : April-02-2020
 ```
 
@@ -27,8 +27,8 @@ of a markdown file.
 ## Syntax
 
 ```powershell
-markdown2rst [-MdPath] <String> [-OutputFolder] 
-<String> [-Recurse] [-Silent] [-FilterRst] [<CommonParameters>]  
+markdown2rst [-MdPath] <String> [-OutputFolder] <String> [-Recurse] 
+[-Silent] [-FilterRst] [<CommonParameters>]  
 ```
 
 ## Parameters

@@ -8,7 +8,7 @@ Convert string to base64
 ```
 Version    : 1.0
 File Name  : base64.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : 2020
 ```
 
@@ -24,8 +24,8 @@ a valid JSON Object.
 ## Syntax
 
 ```powershell
-base64s [-InputString] <String> [-ToJson] 
-[-AndCopyToClipboard] [-WriteToFile] [<CommonParameters>]  
+base64s [-InputString] <String> [-ToJson] [-AndCopyToClipboard] 
+[-WriteToFile] [<CommonParameters>]  
 ```
 
 ## Parameters

@@ -8,7 +8,7 @@
 ```
 Version    : 1.0
 File Name  : batforps.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Jan-06-2020
 ```
 
@@ -21,8 +21,8 @@ Date       : Jan-06-2020
 ## Syntax
 
 ```powershell
-batforps [-Command] [-powershell_script_path] 
-<String> [-output_folder_path] <String> [-Absolute] [<CommonParameters>]  
+batforps [-Command] [-powershell_script_path] <String> 
+[-output_folder_path] <String> [-Absolute] [<CommonParameters>]  
 ```
 
 ## Parameters

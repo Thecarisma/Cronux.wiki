@@ -8,7 +8,7 @@
 ```
 Version    : 1.0
 File Name  : close.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Jan-08-2020
 ```
 

@@ -8,7 +8,7 @@ Create a new file in the current directory
 ```
 Version    : 1.0
 File Name  : touch.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : March-26-2020
 ```
 

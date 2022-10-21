@@ -1,5 +1,5 @@
 
-![](https://github.com/Thecarisma/Cronux/raw/master/docs/cronux.png)
+![](https://github.com/Thecarisma/Cronux/raw/main/docs/cronux.png)
 
 # Cronux
 
@@ -23,6 +23,7 @@ ___
 	- [Install](#install)
 		- [Powershell](#powershell)
 		- [Git Bash](#git-bash)
+		- [Linux Bash](#linux-bash)
 		- [Download Zip and Extract](#download-zip-and-extract)
 	- [Uninstall](#uninstall)
 	- [Update](#update)
@@ -53,7 +54,7 @@ The script provides wrapper commands for various application e.g git, kubectl. T
 Run your powershell as admin and execute:
 
 ```powershell
-Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://thecarisma.github.io/installx.ps1'))
+Set-ExecutionPolicy Bypass -Scope Process -Force; iex ((New-Object System.Net.WebClient).DownloadString('https://thecarisma.github.io/Cronux/installx.ps1'))
 ```
 
 #### Git Bash
@@ -62,6 +63,16 @@ If you have git bash installed use the one line command below to install cronux
 
 ```bash
 git clone https://github.com/Thecarisma/Cronux.git && cd ./Cronux && ./Cronux.sh installx
+```
+
+#### Linux Bash
+
+Install powershell following the procedure [here](https://docs.microsoft.com/en-us/powershell/scripting/install/installing-powershell-core-on-linux?view=powershell-7.1) or if you are have snap installed install with `snap install powershell --classic`. The install cronux using 
+the command below
+
+```bash
+
+powershell <(curl -s https://thecarisma.github.io/Cronux/installx.ps1)
 ```
 
 #### Download Zip and Extract
@@ -184,14 +195,16 @@ It advisable to make the Execution policy restricted for safety reasons.
 All the command are listed below with it alias(es)
 
 ```bash
-$, gencert, gencodesigncert, installpfx, installpfxx, batforps,
-pstobat, wrapcommand, aboutx, buildcronux, chelp, helpx, installfolderx,
-installx, listx, uninstallx, updatex, versionx, base64, base64s,
-docronux, ps12markdown, psdoc, psdoc2markdown, extractx, superwatcher,
-touch, watcher, watcherb, gitclone, gitcommit, gitfpush, gitpull,
-gitpush, gitstatus, deletepod, getpods, kubecontext, logpod, podexec,
-podshell, portforward, ipof, printhead, close, elevate, makepssafeagain,
-makepsunsafe, whatami, Cronux
+$, extractx, gencert, gencodesigncert, installpfx, installpfxx,
+batforps, pstobat, shforps, wrapcommand, aboutx, buildcronux,
+chelp, helpx, installfolderx, installx, listx, removecommand,
+uninstallx, updatex, versionx, base64, base64s, docronux, markdown2rst,
+ps12markdown, psdoc, psdoc2markdown, superwatcher, touch, watcher,
+watcherb, gitbranch, gitclone, gitcommit, gitcommitwd, gitfpush,
+gitlog, gitlogp, gitpull, gitpush, gitstatus, say, deletepod, getpods,
+kubecontext, logpod, podexec, podshell, portforward, ipof, serve,
+wdetail, printhead, close, elevate, makepssafeagain, makepsunsafe,
+timex, whatami, Cronux
 ```
 
 To view all the Cronux native and exported commands:

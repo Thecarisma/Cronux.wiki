@@ -8,7 +8,7 @@
 ```
 Version    : 1.0
 File Name  : pstobat.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Jan-06-2020
 ```
 
@@ -21,8 +21,8 @@ Date       : Jan-06-2020
 ## Syntax
 
 ```powershell
-pstobat [[-batch_path] <String>] [[-embed] 
-<String>] [<CommonParameters>]  
+pstobat [[-batch_path] <String>] [[-embed] <String>] 
+[<CommonParameters>]  
 ```
 
 ## Parameters

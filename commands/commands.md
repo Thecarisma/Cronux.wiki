@@ -14,6 +14,7 @@ Content of commands
 - [crypto](.//crypto)
 - [system](.//system)
 - [git](.//git)
+- [programming](.//programming)
 - [net](.//net)
 - [interactive](.//interactive)
 - [certificates](.//certificates)

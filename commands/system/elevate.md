@@ -8,7 +8,7 @@ Start an application as Administrator
 ```
 Version    : 1.0
 File Name  : elevate.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : April-01-2020
 ```
 
@@ -24,8 +24,8 @@ arguments are sent to the application.
 ## Syntax
 
 ```powershell
-elevate [[-App] <String>] [[-ExtraArguments] 
-<String[]>] [<CommonParameters>]  
+elevate [[-App] <String>] [[-ExtraArguments] <String[]>] 
+[<CommonParameters>]  
 ```
 
 ## Parameters

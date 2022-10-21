@@ -8,7 +8,7 @@
 ```
 Version    : 1.0
 File Name  : markdownpsdoc.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Jan-08-2020
 ```
 
@@ -28,9 +28,8 @@ shell
 ## Syntax
 
 ```powershell
-psdoc2markdown [-PsDocPath] <String> 
-[-OutputFolder] <String> [[-ProjectName] <String>] [-SkipHtml] [-SkipNotes] [-SkipIndex] [-Silent] [-Recurse] 
-[<CommonParameters>]  
+psdoc2markdown [-PsDocPath] <String> [-OutputFolder] <String> 
+[[-ProjectName] <String>] [-SkipHtml] [-SkipNotes] [-SkipIndex] [-Silent] [-Recurse] [<CommonParameters>]  
 ```
 
 ## Parameters

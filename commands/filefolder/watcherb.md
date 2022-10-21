@@ -7,7 +7,7 @@ Execute Windows Command prompt command when an event occur in a directory.
 
 ```
 File Name  : watcherb.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Mar-12-2020
 ```
 
@@ -43,8 +43,8 @@ The command is executed in the monitored folder.
 ## Syntax
 
 ```powershell
-watcherb [-FolderPath] <String> 
-[-CommandToExecute] <String> [-Create] [-Delete] [-Change] [-Rename] [<CommonParameters>]  
+watcherb [-FolderPath] <String> [-CommandToExecute] <String> [-Create] 
+[-Delete] [-Change] [-Rename] [<CommonParameters>]  
 ```
 
 ## Parameters

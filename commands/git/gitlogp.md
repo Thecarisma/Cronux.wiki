@@ -7,7 +7,7 @@ Print the repository log in pretty format.
 
 ```
 File Name  : gitlogp.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Sep-06-2020
 ```
 
@@ -24,8 +24,7 @@ repository folder and you must have git installed on your Windows
 ## Syntax
 
 ```powershell
-gitlogp [[-Format] <String>] [[-OtherArgs] <String[]>] 
-[<CommonParameters>]  
+gitlogp [[-Format] <String>] [[-OtherArgs] <String[]>] [<CommonParameters>]  
 ```
 
 ## Parameters

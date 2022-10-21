@@ -8,7 +8,7 @@ Uninstall Cronux from the system.
 ```
 Version    : 1.0
 File Name  : uninstallx.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : April-01-2020
 ```
 

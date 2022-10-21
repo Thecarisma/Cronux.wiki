@@ -8,7 +8,7 @@ Execute a command in a pod using it full name or select from matching pods.
 ```
 Version    : 1.0
 File Name  : podexec.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : March-31-2020
 ```
 
@@ -28,8 +28,7 @@ The commands after the pod name are executed.
 ## Syntax
 
 ```powershell
-podexec [-PodName] <String> -Commands <String[]> 
-[<CommonParameters>]  
+podexec [-PodName] <String> -Commands <String[]> [<CommonParameters>]  
 ```
 
 ## Parameters

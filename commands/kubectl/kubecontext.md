@@ -8,7 +8,7 @@ View and change the kubernetes configuration context
 ```
 Version    : 1.0
 File Name  : kubecontext.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : March-27-2020
 ```
 
@@ -31,8 +31,8 @@ not be combined.
 ## Syntax
 
 ```powershell
-kubecontext [[-ContextName] <String>] [-All] [-User] 
-[-Users] [<CommonParameters>]  
+kubecontext [[-ContextName] <String>] [-All] [-User] [-Users] 
+[<CommonParameters>]  
 ```
 
 ## Parameters

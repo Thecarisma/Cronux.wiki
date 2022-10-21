@@ -8,7 +8,7 @@
 ```
 Version    : 1.0
 File Name  : ps12markdown.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : March-12-2020
 ```
 
@@ -23,8 +23,8 @@ shell
 ## Syntax
 
 ```powershell
-ps12markdown [-Path] <String> [-OutputFolder] 
-<String> [[-ProjectName] <String>] [-SkipHtml] [-SkipNotes] [-Silent] [-Recurse] [-Keep] [<CommonParameters>]  
+ps12markdown [-Path] <String> [-OutputFolder] <String> 
+[[-ProjectName] <String>] [-SkipHtml] [-SkipNotes] [-Silent] [-Recurse] [-Keep] [<CommonParameters>]  
 ```
 
 ## Parameters

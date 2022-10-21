@@ -8,7 +8,7 @@
 ```
 Version    : 1.0
 File Name  : shforps.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : May-03-2020
 ```
 
@@ -21,8 +21,8 @@ Date       : May-03-2020
 ## Syntax
 
 ```powershell
-shforps [-Command] [-powershell_script_path] 
-<String> [-output_folder_path] <String> [-Absolute] [<CommonParameters>]  
+shforps [-Command] [-powershell_script_path] <String> 
+[-output_folder_path] <String> [-Absolute] [<CommonParameters>]  
 ```
 
 ## Parameters

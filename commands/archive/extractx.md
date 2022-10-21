@@ -8,7 +8,7 @@
 ```
 Version    : 1.0
 File Name  : extractx.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Jan-06-2020
 ```
 
@@ -22,8 +22,7 @@ Only Alias and Application is exported
 ## Syntax
 
 ```powershell
-extractx [-export_list_path] <String> [-Application] 
-[<CommonParameters>]  
+extractx [-export_list_path] <String> [-Application] [<CommonParameters>]  
 ```
 
 ## Parameters

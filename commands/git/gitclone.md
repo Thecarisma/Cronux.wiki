@@ -1,13 +1,13 @@
 
 # gitclone
 
-A shorthand script to clone a repository master or specified branch  
+A shorthand script to clone a repository default or specified branch  
 
 ---
 
 ```
 File Name  : gitclone.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Mar-01-2020
 ```
 
@@ -15,7 +15,7 @@ Date       : Mar-01-2020
     
 A short compact command to quickly clone a repository. 
 To clone a specific branch add the branch name as 
-the second parameter. The master branch is clone by 
+the second parameter. The default branch is clone by 
 default if the branch name is not specified.
     
 
@@ -24,8 +24,7 @@ default if the branch name is not specified.
 ## Syntax
 
 ```powershell
-gitclone [-RepoUrl] <String> [[-Branch] <String>] 
-[<CommonParameters>]  
+gitclone [-RepoUrl] <String> [[-Branch] <String>] [<CommonParameters>]  
 ```
 
 ## Parameters

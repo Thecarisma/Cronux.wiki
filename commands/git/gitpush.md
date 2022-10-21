@@ -7,7 +7,7 @@ Add and commit all the edited file to git with the commit message as the variadi
 
 ```
 File Name  : gitpush.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Jan-03-2020
 ```
 

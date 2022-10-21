@@ -8,7 +8,7 @@ Convert a text to speech
 ```
 Version    : 1.0
 File Name  : say.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Jul-30-2020
 ```
 

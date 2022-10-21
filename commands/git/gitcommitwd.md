@@ -7,7 +7,7 @@ Commit or ammend a commit with a custom date.
 
 ```
 File Name  : gitcommit.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Mar-30-2020
 ```
 
@@ -25,8 +25,7 @@ commit message as the variadic arguments without quotes
 ## Syntax
 
 ```powershell
-gitcommitwd [[-Day] <Int32>] [-Amend] [-args] <String[]> 
-[<CommonParameters>]  
+gitcommitwd [[-Day] <Int32>] [-Amend] [-args] <String[]> [<CommonParameters>]  
 ```
 
 ## Parameters

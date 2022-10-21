@@ -24,8 +24,8 @@ a valid JSON Object.
 ## Syntax
 
 ```powershell
-base64 [-InputFile] <String> [-ToJson] 
-[-AndCopyToClipboard] [-WriteToFile] [<CommonParameters>]  
+base64 [-InputFile] <String> [-ToJson] [-AndCopyToClipboard] [-WriteToFile] 
+[<CommonParameters>]  
 ```
 
 ## Parameters

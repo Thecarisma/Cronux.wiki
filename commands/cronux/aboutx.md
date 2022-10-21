@@ -8,7 +8,7 @@ About Cronux
 ```
 Version    : 1.0
 File Name  : aboutx.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Jan-08-2020
 ```
 
@@ -25,8 +25,7 @@ Most importantly this script holds the actual version of Cronux.
 ## Syntax
 
 ```powershell
-aboutx [-Version] [-Year] [-Author] [-Licence] 
-[<CommonParameters>]  
+aboutx [-Version] [-Year] [-Author] [-Licence] [<CommonParameters>]  
 ```
 
 ## Parameters

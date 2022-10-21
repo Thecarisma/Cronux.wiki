@@ -7,7 +7,7 @@ Update Cronux installation.
 
 ```
 File Name  : updatex.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Mar-09-2020
 ```
 

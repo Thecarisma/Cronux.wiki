@@ -8,7 +8,7 @@ Remove a command from Cronux
 ```
 Version    : 1.0
 File Name  : removecommand.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : April-01-2020
 ```
 
@@ -23,8 +23,7 @@ file and it powershell script are deleted also.
 ## Syntax
 
 ```powershell
-removecommand [[-CommandsToRemove] <String>] 
-[<CommonParameters>]  
+removecommand [[-CommandsToRemove] <String>] [<CommonParameters>]  
 ```
 
 ## Parameters

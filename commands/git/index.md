@@ -9,10 +9,11 @@ Content of commands/git
 - [gitlog](./gitlog)
 - [gitlogp](./gitlogp)
 - [gitstatus](./gitstatus)
-- [gitpush](./gitpush)
+- [gitppp](./gitppp)
 - [gitbranch](./gitbranch)
 - [gitcommitwd](./gitcommitwd)
 - [gitpull](./gitpull)
 - [gitfpush](./gitfpush)
 - [gitcommit](./gitcommit)
+- [gitpush](./gitpush)
 

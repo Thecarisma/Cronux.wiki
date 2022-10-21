@@ -8,7 +8,7 @@ Generate a secure code signing certificate.
 ```
 Version    : 1.0
 File Name  : gencodesigncert.ps1
-Author     : Adewale Azeez - azeezadewale98@gmail.com
+Author     : Adewale Azeez - iamthecarisma@gmail.com
 Date       : Jan-09-2020
 ```
 
@@ -28,8 +28,8 @@ is generated.
 ## Syntax
 
 ```powershell
-gencodesigncert [-cert_name] <String> 
-[-expiry_year_] <Int32> [-output_folder_path] <String> [-password_] <String> [<CommonParameters>]  
+gencodesigncert [-cert_name] <String> [-expiry_year_] <Int32> 
+[-output_folder_path] <String> [-password_] <String> [<CommonParameters>]  
 ```
 
 ## Parameters
